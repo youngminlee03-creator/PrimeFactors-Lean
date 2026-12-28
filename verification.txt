@@ -1,0 +1,1527 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Lake version 5.0.0-src+797c613 (Lean version 4.24.0)
+✔ [2991/3074] Built PrimeFactors.Poles (2.7s)
+✔ [2994/3074] Built PrimeFactors.LogSum (3.2s)
+✔ [2995/3097] Built PrimeFactors.Multiplicity (3.5s)
+✔ [3123/3270] Built PrimeFactors.PrimeMass (3.7s)
+✔ [3127/3270] Built PrimeFactors.Completion (3.9s)
+✔ [3128/3270] Built PrimeFactors.Constants (4.2s)
+✔ [3134/3270] Built PrimeFactors.Differencing (4.4s)
+✔ [3135/3270] Built PrimeFactors.ShortVector (3.9s)
+✔ [3136/3270] Built PrimeFactors.Numerator (2.1s)
+✔ [3137/3274] Built PrimeFactors.Growth (5.3s)
+✔ [3138/3274] Built PrimeFactors.Fractions (2.6s)
+✔ [3139/3282] Built PrimeFactors.Correlation (6.2s)
+✔ [3148/3332] Built PrimeFactors.LandauGrid (2.6s)
+✔ [3169/3332] Built PrimeFactors.PowerBound (3.2s)
+✔ [3170/3332] Built PrimeFactors.Symmetric (2.9s)
+✔ [3171/3332] Built PrimeFactors.Weighted (3.2s)
+✔ [3172/3332] Built PrimeFactors.Ranges (3.0s)
+✔ [3173/3332] Built PrimeFactors.Density (2.6s)
+✔ [3174/3332] Built PrimeFactors.ArtinSchreier (2.4s)
+✔ [3175/3332] Built PrimeFactors.Rectangles (2.6s)
+✔ [3176/3332] Built PrimeFactors.Iteration (2.6s)
+✔ [3177/3332] Built PrimeFactors.ZFInput (1.9s)
+✔ [3178/3332] Built PrimeFactors.PerronKernel (2.4s)
+✔ [3179/3332] Built PrimeFactors.LocalDiff (2.1s)
+✔ [3180/3332] Built PrimeFactors.Pointwise (2.4s)
+✔ [3181/3332] Built PrimeFactors.Decay (2.7s)
+✔ [3182/3332] Built PrimeFactors.Intervals (2.8s)
+✔ [3183/3332] Built PrimeFactors.ZFRegular (2.6s)
+✔ [3184/3332] Built PrimeFactors.PerronMain (2.4s)
+✔ [3185/3332] Built PrimeFactors.PerronRect (2.4s)
+✔ [3186/3332] Built PrimeFactors.Main (1.6s)
+✔ [3187/3332] Built PrimeFactors.Kernel (1.8s)
+✔ [3188/3332] Built PrimeFactors.Mass (1.8s)
+✔ [3189/3332] Built PrimeFactors.Weil (2.2s)
+✔ [3190/3332] Built PrimeFactors.Mean (1.9s)
+✔ [3191/3332] Built PrimeFactors.ZFLocal (2.0s)
+✔ [3192/3332] Built PrimeFactors.PerronSeries (2.7s)
+✔ [3193/3332] Built PrimeFactors.ModWave (2.6s)
+✔ [3194/3332] Built PrimeFactors.PhaseSplit (3.3s)
+✔ [3195/3332] Built PrimeFactors.Trig (3.2s)
+✔ [3196/3332] Built PrimeFactors.Additive (2.5s)
+✔ [3197/3332] Built PrimeFactors.Tail (3.9s)
+✔ [3198/3332] Built PrimeFactors.AvgIteration (3.0s)
+✔ [3199/3332] Built PrimeFactors.GridSets (4.3s)
+✔ [3200/3332] Built PrimeFactors.SinglePole (2.9s)
+✔ [3201/3332] Built PrimeFactors.Rational (3.3s)
+✔ [3202/3332] Built PrimeFactors.Sparse (2.8s)
+✔ [3203/3332] Built PrimeFactors.Lifting (2.5s)
+✔ [3204/3332] Built PrimeFactors.Partition (2.7s)
+✔ [3205/3332] Built PrimeFactors.PeriodCount (3.1s)
+✔ [3206/3332] Built PrimeFactors.ETBase (2.3s)
+✔ [3207/3332] Built PrimeFactors.PerronParameters (3.3s)
+✔ [3208/3332] Built PrimeFactors.ZFGrowth (4.2s)
+✔ [3209/3332] Built PrimeFactors.Smoothing (8.5s)
+✔ [3210/3332] Built PrimeFactors.WeilReduction (2.7s)
+✔ [3211/3332] Built PrimeFactors.LocalCharacter (3.3s)
+✔ [3212/3332] Built PrimeFactors.IdealBase (2.9s)
+✔ [3213/3332] Built PrimeFactors.RootCounts (2.5s)
+✔ [3214/3332] Built PrimeFactors.MomentBands (3.1s)
+✔ [3215/3332] Built PrimeFactors.Samples (2.8s)
+✔ [3216/3332] Built PrimeFactors.AvgDecay (5.9s)
+✔ [3217/3332] Built PrimeFactors.PerronUnsmoothed (7.4s)
+✔ [3218/3332] Built PrimeFactors.Powers (3.1s)
+✔ [3219/3332] Built PrimeFactors.PerronIntegral (7.8s)
+✔ [3220/3332] Built PrimeFactors.ETSaw (3.7s)
+✔ [3221/3332] Built PrimeFactors.ETExpansion (3.1s)
+✔ [3222/3332] Built PrimeFactors.ETKernel (3.4s)
+✔ [3223/3332] Built PrimeFactors.CitedBound (2.8s)
+✔ [3224/3332] Built PrimeFactors.ETUnsmooth (5.2s)
+✔ [3225/3332] Built PrimeFactors.ScalarOrthogonality (3.2s)
+✔ [3226/3332] Built PrimeFactors.IdealCount (3.6s)
+✔ [3227/3332] Built PrimeFactors.IdealLog (4.1s)
+✔ [3228/3332] Built PrimeFactors.KummerRoots (3.8s)
+✔ [3229/3332] Built PrimeFactors.Boxes (3.4s)
+✔ [3230/3332] Built PrimeFactors.ZFPositive (6.1s)
+✔ [3231/3332] Built PrimeFactors.SmallMean (3.6s)
+✔ [3232/3332] Built PrimeFactors.BWBase (2.7s)
+✔ [3233/3332] Built PrimeFactors.ScalarPoles (2.0s)
+✔ [3234/3332] Built PrimeFactors.PerronShift (4.5s)
+✔ [3235/3332] Built PrimeFactors.LandauBase (2.0s)
+✔ [3236/3332] Built PrimeFactors.IdealMangoldtBase (3.0s)
+✔ [3237/3332] Built PrimeFactors.LinearWeight (3.7s)
+✔ [3238/3332] Built PrimeFactors.IdealFibres (3.6s)
+✔ [3239/3332] Built PrimeFactors.CubeBase (4.3s)
+✔ [3240/3332] Built PrimeFactors.ErdosTuran (3.6s)
+✔ [3241/3332] Built PrimeFactors.BWTwist (2.9s)
+✔ [3242/3332] Built PrimeFactors.BWLog (3.2s)
+✔ [3243/3332] Built PrimeFactors.NormPrime (4.8s)
+✔ [3244/3332] Built PrimeFactors.Transfer (4.3s)
+✔ [3245/3332] Built PrimeFactors.CubeError (5.0s)
+✔ [3246/3332] Built PrimeFactors.ZF (4.0s)
+✔ [3247/3332] Built PrimeFactors.BWBridge (3.4s)
+✔ [3248/3332] Built PrimeFactors.BWEuler (3.7s)
+✔ [3249/3332] Built PrimeFactors.BWDistribution (3.2s)
+✔ [3250/3332] Built PrimeFactors.BWParameters (3.2s)
+✔ [3251/3332] Built PrimeFactors.BWDimension (2.9s)
+✔ [3252/3332] Built PrimeFactors.BWOrder (3.2s)
+✔ [3253/3332] Built PrimeFactors.ScalarMass (3.1s)
+✔ [3254/3332] Built PrimeFactors.LandauCells (4.1s)
+✔ [3255/3332] Built PrimeFactors.LandauChart (3.8s)
+✔ [3256/3332] Built PrimeFactors.IdealMangoldtSum (3.7s)
+✔ [3257/3332] Built PrimeFactors.CubeRep (3.8s)
+✔ [3258/3332] Built PrimeFactors.BWTerminate (3.3s)
+✔ [3259/3332] Built PrimeFactors.Absorb (3.1s)
+✔ [3260/3332] Built PrimeFactors.IdealError (5.2s)
+✔ [3261/3332] Built PrimeFactors.PerronRight (3.7s)
+✔ [3262/3332] Built PrimeFactors.NormSplit (4.5s)
+✔ [3263/3332] Built PrimeFactors.BWAux (2.9s)
+✔ [3264/3332] Built PrimeFactors.BWTransfer (3.2s)
+✔ [3265/3332] Built PrimeFactors.ScalarCount (2.8s)
+✔ [3266/3332] Built PrimeFactors.BWTrace (3.6s)
+✔ [3267/3332] Built PrimeFactors.CramerPower (6.2s)
+✔ [3268/3332] Built PrimeFactors.LandauCover (3.1s)
+✔ [3269/3332] Built PrimeFactors.LandauLattice (3.0s)
+✔ [3270/3332] Built PrimeFactors.Reduction (2.4s)
+✔ [3271/3332] Built PrimeFactors.IdealMangoldtSeries (3.0s)
+✔ [3272/3332] Built PrimeFactors.Mertens (2.9s)
+✔ [3273/3332] Built PrimeFactors.Cube (3.7s)
+✔ [3274/3332] Built PrimeFactors.BWStepanov (2.7s)
+✔ [3275/3332] Built PrimeFactors.Perron (3.1s)
+✔ [3276/3332] Built PrimeFactors.LandauClass (5.0s)
+✔ [3277/3332] Built PrimeFactors.CramerBound (3.1s)
+✔ [3278/3332] Built PrimeFactors.Scales (2.6s)
+✔ [3279/3332] Built PrimeFactors.IdealZF (3.4s)
+✔ [3280/3332] Built PrimeFactors.BombieriWeil (2.4s)
+✔ [3281/3332] Built PrimeFactors.CubeConvolution (3.4s)
+✔ [3282/3332] Built PrimeFactors.Duplicates (3.7s)
+✔ [3283/3332] Built PrimeFactors.Separation (2.0s)
+✔ [3284/3332] Built PrimeFactors.ReverseSum (3.0s)
+✔ [3285/3332] Built PrimeFactors.BoxFloor (3.2s)
+✔ [3286/3332] Built PrimeFactors.BoxCard (2.4s)
+✔ [3287/3332] Built PrimeFactors.Landau (4.0s)
+✔ [3288/3332] Built PrimeFactors.SamplePhase (3.4s)
+✔ [3289/3332] Built PrimeFactors.Parametrization (4.2s)
+✔ [3290/3332] Built PrimeFactors.Slots (1.9s)
+✔ [3291/3332] Built PrimeFactors.Assembly (2.0s)
+✔ [3292/3332] Built PrimeFactors.BoxProduct (2.1s)
+✔ [3293/3332] Built PrimeFactors.BadCount (2.0s)
+✔ [3294/3332] Built PrimeFactors.IdealContinuation (2.9s)
+✔ [3295/3332] Built PrimeFactors.Indexed (1.9s)
+✔ [3296/3332] Built PrimeFactors.CRTFactors (1.0s)
+✔ [3297/3332] Built PrimeFactors.BoxScales (1.7s)
+✔ [3298/3332] Built PrimeFactors.Rows (1.8s)
+✔ [3299/3332] Built PrimeFactors.PrimeReduction (1.0s)
+✔ [3300/3332] Built PrimeFactors.LocalSplit (1.0s)
+✔ [3301/3332] Built PrimeFactors.RightCount (1.7s)
+✔ [3302/3332] Built PrimeFactors.RowChoice (2.0s)
+✔ [3303/3332] Built PrimeFactors.LightRow (2.3s)
+✔ [3304/3332] Built PrimeFactors.BadModuli (2.2s)
+✔ [3305/3332] Built PrimeFactors.Discard (2.0s)
+✔ [3306/3332] Built PrimeFactors.ShortLocal (2.0s)
+✔ [3307/3332] Built PrimeFactors.LocalScalar (3.0s)
+✔ [3308/3332] Built PrimeFactors.RowBounds (1.6s)
+✔ [3309/3332] Built PrimeFactors.Construct (1.6s)
+✔ [3310/3332] Built PrimeFactors.Exceptional (3.3s)
+✔ [3311/3332] Built PrimeFactors.PhaseSharp (3.4s)
+✔ [3312/3332] Built PrimeFactors.Indicator (3.3s)
+✔ [3313/3332] Built PrimeFactors.FordQian (3.5s)
+✔ [3314/3332] Built PrimeFactors.SmallSharp (3.7s)
+✔ [3315/3332] Built PrimeFactors.LightCRT (3.9s)
+✔ [3316/3332] Built PrimeFactors.Original (2.6s)
+✔ [3317/3332] Built PrimeFactors.IndicatorSharp (2.6s)
+✔ [3318/3332] Built PrimeFactors.CubeSum (2.6s)
+✔ [3319/3332] Built PrimeFactors.PowerToFQ (3.2s)
+✔ [3320/3332] Built PrimeFactors.Unconditional (3.4s)
+✔ [3321/3332] Built PrimeFactors.ETRectangles (2.4s)
+✔ [3322/3332] Built PrimeFactors.IdealMangoldt (2.1s)
+✔ [3323/3332] Built PrimeFactors.CubePrime (2.6s)
+✔ [3324/3332] Built PrimeFactors.FordQianProof (1.5s)
+✔ [3325/3332] Built PrimeFactors.CubeTotal (1.8s)
+✔ [3326/3332] Built PrimeFactors.MertensSharp (1.6s)
+✔ [3327/3332] Built PrimeFactors.PointwiseProof (1.3s)
+✔ [3328/3332] Built PrimeFactors.Seven (1.3s)
+✔ [3329/3332] Built PrimeFactors.FQPath (1.2s)
+✔ [3330/3332] Built PrimeFactors.Paper (1.4s)
+✔ [3331/3332] Built PrimeFactors (1.2s)
+Build completed successfully (3332 jobs).
+PrimeFactors.theorem11 {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  have ε :=
+    1 / (8 * (↑d - 1) * ↑(d * (d - 1) + 2).factorial * 2 ^ ((d ^ 2 + d + 2) * (d + 1))) *
+      Real.log (1 + 1 / (80 * ↑(d ^ 2 + d + 2) * 4 ^ (d * (d - 1) + 2) + 1)) ^ (d * (d - 1) + 3);
+  ∃ X₀,
+    ∀ (X : ℝ),
+      X₀ ≤ X →
+        6 * (↑d - 1) * ε * X ≤
+          ↑{n ∈ Finset.Ioc ⌊X⌋₊ ⌊2 * X⌋₊ | ↑n ^ (1 + ε) < ↑(PrimeFactors.largestPrime (Polynomial.eval (↑n) F))}.card
+'PrimeFactors.theorem11' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PrimeFactors.largestPrime : ℤ → ℕ :=
+fun m => m.natAbs.primeFactors.sup id
+def PrimeFactors.MainStatement : Prop :=
+∀ (d : ℕ) (F : Polynomial ℤ),
+  2 ≤ d → F.natDegree = d → Irreducible (Polynomial.map (Int.castRingHom ℚ) F) → PrimeFactors.PositiveProportion F d
+PrimeFactors.epsilon_pos {d : ℕ} (hd : 2 ≤ d) : 0 < PrimeFactors.epsilon d
+PrimeFactors.proportion_pos {d : ℕ} (hd : 2 ≤ d) : 0 < PrimeFactors.proportion d
+def PrimeFactors.PositiveProportion : Polynomial ℤ → ℕ → Prop :=
+fun F d =>
+  ∀ᶠ (X : ℝ) in Filter.atTop,
+    PrimeFactors.proportion d * X ≤
+      ↑{n ∈ PrimeFactors.window X | PrimeFactors.Good (PrimeFactors.epsilon d) n (PrimeFactors.value F n)}.card
+def PrimeFactors.Good : ℝ → ℕ → ℕ → Prop :=
+fun e n m => ∃ p, Nat.Prime p ∧ p ∣ m ∧ ↑n ^ (1 + e) < ↑p
+def PrimeFactors.epsilon : ℕ → ℝ :=
+fun d =>
+  1 / (8 * (↑d - 1) * ↑(PrimeFactors.width d).factorial * PrimeFactors.cap d) *
+    Real.log (1 + 1 / (PrimeFactors.denom d + 1)) ^ (PrimeFactors.width d + 1)
+def PrimeFactors.proportion : ℕ → ℝ :=
+fun d => 6 * PrimeFactors.tau d
+PrimeFactors.main_unconditional : PrimeFactors.MainStatement
+'PrimeFactors.main_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PrimeFactors.PairMean : Polynomial ℤ → ℕ → Prop :=
+fun F d =>
+  Filter.Tendsto (fun X => (∑ n ∈ PrimeFactors.window X, ↑(PrimeFactors.pairs d X (PrimeFactors.value F n)).card) / X)
+    Filter.atTop (nhds (PrimeFactors.meanCoeff d))
+PrimeFactors.proposition21 {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) : PrimeFactors.PairMean F d
+'PrimeFactors.proposition21' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.lemma22 {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) : PrimeFactors.Lemma22 F d
+'PrimeFactors.lemma22' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.concrete_boxes {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  ∃ C,
+    1 ≤ C ∧
+      ∀ᶠ (X : ℝ) in Filter.atTop,
+        ∀ b ∈ PrimeFactors.boxes (PrimeFactors.samples F d X) X,
+          ∀ (h : ℕ),
+            1 ≤ h →
+              ↑h ≤ PrimeFactors.boxB d X b ^ PrimeFactors.saving d →
+                ∃ a,
+                  PrimeFactors.ConcreteBox d (PrimeFactors.boxB d X b) (PrimeFactors.boxY d X b) C h
+                    (PrimeFactors.block (PrimeFactors.samples F d X) X b) a
+def PrimeFactors.ConcreteBox : ℕ → ℝ → ℝ → ℝ → ℕ → Finset PrimeFactors.Sample → PrimeFactors.Assignment → Prop :=
+fun d B Y C h s a =>
+  have r := a.makeRow s h;
+  have T := a.kept s;
+  PrimeFactors.PrimeSupport a s h ∧
+    ↑a.n ≤ C * B ^ (↑d - 1) ∧
+      (∀ i ∈ Finset.range a.n, (r i).bounds d B Y C PrimeFactors.RationalData ∧ PrimeFactors.RowSplits a s d h i) ∧
+        T ⊆ s ∧
+          ↑(s \ T).card ≤ C * B ^ (↑d - 0.48) * Y ∧
+            Set.InjOn a.assign ↑T ∧
+              (∀ i ∈ T, a.assign i ∈ PrimeFactors.slots a.n r B) ∧
+                (∀ x ∈ PrimeFactors.slots a.n r B, x ∉ Finset.image a.assign T → PrimeFactors.slotValue r x = 0) ∧
+                  ∀ i ∈ T, PrimeFactors.PhaseData d B C h i (PrimeFactors.slotValue r (a.assign i))
+def PrimeFactors.PrimeSupport : PrimeFactors.Assignment → Finset PrimeFactors.Sample → ℕ → Prop :=
+fun a s h =>
+  ∀ (l c : ℕ) (t : ℤ), a.coeff s h l c t ≠ 0 → ∃ p, Nat.Prime p ∧ (a.row l).j ≠ 0 ∧ (a.row l).m t = (a.row l).j * ↑p
+PrimeFactors.prime_support {F : Polynomial ℤ} {d h : ℕ} {X B C : ℝ} {a : PrimeFactors.Assignment}
+  {s : Finset PrimeFactors.Sample} (hd : 2 ≤ d) (hx : 1 < X) (hsub : s ⊆ PrimeFactors.samples F d X)
+  (hf : a.fits s B C d) : PrimeFactors.PrimeSupport a s h
+PrimeFactors.lemma32 {F : Polynomial ℤ} {d h : ℕ} {X C M : ℝ} {b : ℕ × ℕ} {a : PrimeFactors.Assignment} (hd : 2 ≤ d)
+  (hx : 1 < X) (hl : 3 ≤ Real.log X) (hB : 1 < PrimeFactors.boxB d X b) (hC : 1 ≤ C)
+  (hh : ↑h ≤ PrimeFactors.boxB d X b ^ PrimeFactors.saving d)
+  (hs :
+    ↑(PrimeFactors.block (PrimeFactors.samples F d X) X b).card ≤
+      M * PrimeFactors.boxB d X b ^ d * PrimeFactors.boxY d X b)
+  (hi :
+    PrimeFactors.ConcreteBox d (PrimeFactors.boxB d X b) (PrimeFactors.boxY d X b) C h
+      (PrimeFactors.block (PrimeFactors.samples F d X) X b) a) :
+  have r := a.makeRow (PrimeFactors.block (PrimeFactors.samples F d X) X b) h;
+  ‖PrimeFactors.boxSum F d X b h - ∑ i ∈ Finset.range a.n, (r i).total (PrimeFactors.boxB d X b)‖ ≤
+    PrimeFactors.boxCoeff d C M * PrimeFactors.boxB d X b ^ (↑d - 0.48) * PrimeFactors.boxY d X b
+'PrimeFactors.lemma32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.scalar_second_moment.{u_1} {p : ℕ} [Fact (Nat.Prime p)] {ψ : ZMod p → ℂ} {ι : Type u_1} (s : Finset ι)
+  (f : ι → ZMod p) (hψ : PrimeFactors.PrimeCharacter ψ) :
+  ∑ a ∈ Finset.range p, ‖∑ x ∈ s, ψ (f x) ^ a‖ ^ 2 = ∑ x ∈ s, ↑{y ∈ s | f y = f x}.card * ↑p
+PrimeFactors.proper_fraction_fibres {p : ℕ} [Fact (Nat.Prime p)] {A B : Polynomial (ZMod p)} (hcop : IsCoprime A B)
+  (hdeg : A.natDegree < B.natDegree) {s : Finset (ZMod p)} (hs : ∀ x ∈ s, Polynomial.eval x B ≠ 0) (z : ZMod p) :
+  {y ∈ s | Polynomial.eval y A / Polynomial.eval y B = z}.card ≤ B.natDegree
+PrimeFactors.scalar_mass_bound {p d : ℕ} {W : ℤ → ℂ} (hp : Nat.Prime p) (hd : 2 ≤ d)
+  (hlarge : (d - 1) * 2 ^ (2 * (d * (d - 1)) + 3) < p) (hw : PrimeFactors.SplitFactor p d W) (k : ℕ)
+  (hk : k ≤ 2 * (d * (d - 1)) + 3) :
+  (∑ a ∈ Finset.Ico 1 p, PrimeFactors.shiftMass p k fun t => W t ^ a) ≤
+    ↑((d - 1) * 2 ^ (2 * (d * (d - 1)) + 3)) * ↑p ^ k * ↑p ^ 1.5
+PrimeFactors.bad_scalar_count {p d : ℕ} {W : ℤ → ℂ} (he : PrimeFactors.ScalarEstimate d) (hp : Nat.Prime p)
+  (hlarge : (d - 1) * 2 ^ (2 * (d * (d - 1)) + 3) < p) (hw : PrimeFactors.SplitFactor p d W) :
+  ↑{a ∈ Finset.Ico 1 p | ¬PrimeFactors.lightWave d p fun t => W t ^ a}.card ≤ PrimeFactors.scalarCoeff d * ↑p ^ 0.75
+PrimeFactors.bad_cofactor_cover {q d : ℕ} {F : Polynomial ℤ} {s : Finset PrimeFactors.RootPair} {b j : ℤ} {m G : ℤ → ℤ}
+  {h : ℕ} (he : PrimeFactors.ScalarEstimate d) (hq : Nat.Prime q) (hl : (d - 1) * 2 ^ (2 * (d * (d - 1)) + 3) < q)
+  (hr : PrimeFactors.rho F q ≤ d)
+  (hs :
+    ∀ i ∈ s,
+      q ∈ i.1.primeFactors →
+        Squarefree i.1 ∧
+          i.2 ∈ PrimeFactors.rootResidues F i.1 ∧ PrimeFactors.SplitFactor q d (PrimeFactors.localV b j m G h i q)) :
+  ∃ T,
+    ↑T.card ≤ ↑d * PrimeFactors.scalarCoeff d * ↑q ^ 0.75 ∧
+      ∀ i ∈ s, q ∈ i.1.primeFactors → ¬PrimeFactors.lightWave d q (PrimeFactors.localV b j m G h i q) → i.1 / q % q ∈ T
+PrimeFactors.bad_moduli {B Y C : ℝ} {s : Finset PrimeFactors.RootPair} {d : ℕ} {Bad : PrimeFactors.RootPair → ℕ → Prop}
+  (hB : 1 < B) (hY : B ^ 1.04 ≤ Y) (hC : 0 ≤ C) (hQ : ∀ i ∈ s, ↑i.1 ≤ 2 * Y)
+  (hfib : ∀ (Q : ℕ), {i ∈ s | i.1 = Q}.card ≤ d ^ PrimeFactors.width d)
+  (cover : ∀ (q : ℕ), ∃ T, ↑T.card ≤ C * ↑q ^ 0.75 ∧ ∀ i ∈ s, q ∈ i.1.primeFactors → Bad i q → i.1 / q % q ∈ T)
+  (hb : ∀ i ∈ s, ∃ q ∈ i.1.primeFactors, B ^ 0.48 ≤ ↑q ∧ ↑q ≤ B ^ 0.52 ∧ Bad i q) :
+  ↑s.card ≤ 3 * C * ↑d ^ PrimeFactors.width d * Y / B ^ 8e-2
+PrimeFactors.exceptional_indices {F : Polynomial ℤ} {d h l : ℕ} {X : ℝ} {b : ℕ × ℕ} {a : PrimeFactors.Assignment}
+  (hd : 2 ≤ d) (hdeg : F.natDegree = d) (hx : 1 < X) (hl : 3 ≤ Real.log X)
+  (hb : b ∈ PrimeFactors.boxes (PrimeFactors.samples F d X) X)
+  (hlarge : ↑F.leadingCoeff.natAbs < X ^ PrimeFactors.lowerExp d) (hB : 1 < PrimeFactors.boxB d X b)
+  (hbig : ↑(max (PrimeFactors.poleLimit d) F.leadingCoeff.natAbs) < PrimeFactors.boxB d X b ^ 0.48)
+  (hs : PrimeFactors.RowSplits a (PrimeFactors.block (PrimeFactors.samples F d X) X b) d h l) :
+  have r := a.makeRow (PrimeFactors.block (PrimeFactors.samples F d X) X b) h l;
+  ∑ c ∈ r.classes, ↑{i ∈ r.indices c | ¬PrimeFactors.lightIndex a d h l i}.card ≤
+    PrimeFactors.exceptionCoeff d * PrimeFactors.boxY d X b / PrimeFactors.boxB d X b ^ 8e-2
+PrimeFactors.avg_iterated {L R : ℤ} {p H : ℕ} {B : ℝ} (P : List PrimeFactors.PeriodFactor) (W : ℤ → ℂ) (hB : 0 < B)
+  (hH : 1 ≤ H) (hp : H < p) (hJ : ↑(Finset.Icc L R).card ≤ 5 * B) (hf : PrimeFactors.ValidFactors B H P)
+  (hc : ∀ e ∈ P, e.1.Coprime p) (hw : ∀ (t : ℤ), ‖W t‖ ≤ 1) (hper : Function.Periodic W ↑p) :
+  (‖∑ t ∈ Finset.Icc L R, PrimeFactors.withFactors P W t‖ / B) ^ 2 ^ P.length ≤
+    PrimeFactors.diffConstant P.length *
+      (1 / ↑H + (↑p / B + 5 * PrimeFactors.shiftMass p P.length W / (↑p * ↑H ^ P.length)))
+PrimeFactors.avg_correlation {d p : ℕ} {B : ℝ} (P : List PrimeFactors.PeriodFactor) (W : ℤ → ℂ) (hd : 2 ≤ d)
+  (hp : Nat.Prime p) (hB : 1 < B) (hk : P.length ≤ 2 * (d * (d - 1)) + 3) (hlo : B ^ (0.5 - PrimeFactors.delta d) ≤ ↑p)
+  (hhi : ↑p ≤ B ^ (0.5 + PrimeFactors.delta d))
+  (hf :
+    ∀ e ∈ P,
+      ↑e.1 ≤ B ^ (0.5 + PrimeFactors.delta d) ∧ e.1.Coprime p ∧ (∀ (t : ℤ), ‖e.2 t‖ ≤ 1) ∧ Function.Periodic e.2 ↑e.1)
+  (hw : ∀ (t : ℤ), ‖W t‖ ≤ 1) (hper : Function.Periodic W ↑p) (hlight : PrimeFactors.lightWave d p W) :
+  ‖∑ t ∈ PrimeFactors.correlationInterval B, PrimeFactors.withFactors P W t‖ ≤
+    PrimeFactors.avgConstant d * B ^ (1 - 16 * ↑(PrimeFactors.scale d) * PrimeFactors.delta d)
+PrimeFactors.actual_row_bound {F : Polynomial ℤ} {d h l : ℕ} {X C : ℝ} {b : ℕ × ℕ} {a : PrimeFactors.Assignment}
+  (hd : 2 ≤ d) (hdeg : F.natDegree = d) (hx : 1 < X) (hl : 3 ≤ Real.log X)
+  (hb : b ∈ PrimeFactors.boxes (PrimeFactors.samples F d X) X)
+  (hlarge : ↑F.leadingCoeff.natAbs < X ^ PrimeFactors.lowerExp d) (hC : 1 ≤ C) (hB : 1 < PrimeFactors.boxB d X b)
+  (hbig : ↑(max (PrimeFactors.poleLimit d) F.leadingCoeff.natAbs) < PrimeFactors.boxB d X b ^ 0.48)
+  (hr :
+    (a.makeRow (PrimeFactors.block (PrimeFactors.samples F d X) X b) h l).bounds d (PrimeFactors.boxB d X b)
+      (PrimeFactors.boxY d X b) C PrimeFactors.RationalData)
+  (hs : PrimeFactors.RowSplits a (PrimeFactors.block (PrimeFactors.samples F d X) X b) d h l) :
+  ‖(a.makeRow (PrimeFactors.block (PrimeFactors.samples F d X) X b) h l).total (PrimeFactors.boxB d X b)‖ ≤
+    2 * (5 + C + PrimeFactors.avgConstant d + PrimeFactors.exceptionCoeff d) ^ 3 * PrimeFactors.boxB d X b *
+        PrimeFactors.boxY d X b /
+      PrimeFactors.boxB d X b ^ PrimeFactors.saving d
+PrimeFactors.concrete_box_bound {F : Polynomial ℤ} {d h : ℕ} {X C M : ℝ} {b : ℕ × ℕ} {a : PrimeFactors.Assignment}
+  (hd : 2 ≤ d) (hdeg : F.natDegree = d) (hx : 1 < X) (hl : 3 ≤ Real.log X)
+  (hb : b ∈ PrimeFactors.boxes (PrimeFactors.samples F d X) X)
+  (hlarge : ↑F.leadingCoeff.natAbs < X ^ PrimeFactors.lowerExp d) (hB : 1 < PrimeFactors.boxB d X b)
+  (hbig : ↑(max (PrimeFactors.poleLimit d) F.leadingCoeff.natAbs) < PrimeFactors.boxB d X b ^ 0.48) (hC : 1 ≤ C)
+  (hM : 1 ≤ M) (hh : ↑h ≤ PrimeFactors.boxB d X b ^ PrimeFactors.saving d)
+  (hs :
+    ↑(PrimeFactors.block (PrimeFactors.samples F d X) X b).card ≤
+      M * PrimeFactors.boxB d X b ^ d * PrimeFactors.boxY d X b)
+  (hi :
+    PrimeFactors.ConcreteBox d (PrimeFactors.boxB d X b) (PrimeFactors.boxY d X b) C h
+      (PrimeFactors.block (PrimeFactors.samples F d X) X b) a) :
+  ‖PrimeFactors.boxSum F d X b h‖ ≤
+    (2 * PrimeFactors.boxCoeff d C M ^ 4 + PrimeFactors.boxCoeff d C M) *
+        PrimeFactors.boxB d X b ^ (↑d - PrimeFactors.saving d) *
+      PrimeFactors.boxY d X b
+def PrimeFactors.PolynomialFractionWeil : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (ψ : ZMod p → ℂ),
+  PrimeFactors.PrimeCharacter ψ →
+    ∀ (A B : Polynomial (ZMod p)),
+      B.Monic →
+        Squarefree B →
+          IsCoprime A B →
+            A.natDegree < B.natDegree →
+              2 ≤ B.natDegree →
+                B.natDegree < p →
+                  ‖∑ x, if Polynomial.eval x B = 0 then 0 else ψ (Polynomial.eval x A / Polynomial.eval x B)‖ ≤
+                    (2 * ↑B.natDegree - 2) * √↑p + 1
+def PrimeFactors.EichenauerNiederreiterLemma1 : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (χ : AddChar (ZMod p) ℂ),
+  χ ≠ 1 →
+    ∀ (A B : Polynomial (ZMod p)),
+      B ≠ 0 →
+        A.natDegree < B.natDegree →
+          (∀ (T : RatFunc (AlgebraicClosure (ZMod p))),
+              let K := AlgebraicClosure (ZMod p);
+              have j := algebraMap (ZMod p) K;
+              have ι := algebraMap (Polynomial K) (RatFunc K);
+              ι (Polynomial.map j A) / ι (Polynomial.map j B) ≠ T ^ p - T) →
+            ‖∑ x with Polynomial.eval x B ≠ 0, χ (Polynomial.eval x A / Polynomial.eval x B)‖ ≤
+              (↑B.natDegree + ↑(B.aroots (AlgebraicClosure (ZMod p))).toFinset.card - 2) * √↑p + 1
+PrimeFactors.main_of_cited_bound (h : PrimeFactors.EichenauerNiederreiterLemma1) : PrimeFactors.MainStatement
+PrimeFactors.lemma33_of_citation (Hbw : PrimeFactors.EichenauerNiederreiterLemma1) {p d : ℕ} {W : ℤ → ℂ}
+  (hp : Nat.Prime p) (hd : 2 ≤ d) (h : PrimeFactors.SplitFactor p d W) {H : ℕ} {qs : List ℕ} (hh : H < p)
+  (hq : ∀ q ∈ qs, Nat.Prime q ∧ p ≠ q) (hsize : (d - 1) * 2 ^ qs.length < p) (vs : List ℤ)
+  (hv : PrimeFactors.ValidShifts H qs vs) :
+  ‖∑ i ∈ Finset.range p, PrimeFactors.iterDiff vs W ↑i‖ ≤
+    (2 * (↑d - 1) * 2 ^ qs.length - 2) * √↑p + 1 + ↑d * 2 ^ qs.length
+PrimeFactors.lemma34_of_citation (Hbw : PrimeFactors.EichenauerNiederreiterLemma1) {d : ℕ} {B : ℝ} {f : ℤ → ℂ}
+  (hd : 2 ≤ d) (hB : 1 < B) (hlarge : ↑((d - 1) * 2 ^ (2 * (d * (d - 1)) + 3)) < B ^ 0.48)
+  (h : PrimeFactors.RationalData d B f) :
+  ‖∑ t ∈ PrimeFactors.correlationInterval B, f t‖ ≤
+    PrimeFactors.decayConstant d (PrimeFactors.completeCoeff d) *
+      B ^ (1 - 16 * ↑(PrimeFactors.scale d) * PrimeFactors.delta d)
+PrimeFactors.fraction_not_artin_schreier {K : Type} [Field K] {p : ℕ} (hp : 2 ≤ p) {A B : Polynomial K} (hb : B.Monic)
+  (hcop : IsCoprime A B) (hdeg : 2 ≤ B.natDegree) (hlt : B.natDegree < p) (T : RatFunc K) :
+  (algebraMap (Polynomial K) (RatFunc K)) A / (algebraMap (Polynomial K) (RatFunc K)) B ≠ T ^ p - T
+structure PrimeFactors.PrimeCharacter.{u_1} {K : Type u_1} [Field K] (χ : K → ℂ) : Prop
+number of parameters: 3
+fields:
+  PrimeFactors.PrimeCharacter.norm : ∀ (x : K), ‖χ x‖ = 1
+  PrimeFactors.PrimeCharacter.sub : ∀ (x y : K), χ (x - y) = χ x * (starRingEnd ℂ) (χ y)
+  PrimeFactors.PrimeCharacter.nontrivial : χ 1 ≠ 1
+constructor:
+  PrimeFactors.PrimeCharacter.mk.{u_1} {K : Type u_1} [Field K] {χ : K → ℂ} (norm : ∀ (x : K), ‖χ x‖ = 1)
+    (sub : ∀ (x y : K), χ (x - y) = χ x * (starRingEnd ℂ) (χ y)) (nontrivial : χ 1 ≠ 1) : PrimeFactors.PrimeCharacter χ
+PrimeFactors.main_of_weil (bw : PrimeFactors.PolynomialFractionWeil) : PrimeFactors.MainStatement
+'PrimeFactors.main_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.exponential_sum_of_weil {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) (bw : PrimeFactors.PolynomialFractionWeil) :
+  PrimeFactors.Lemma22 F d
+PrimeFactors.single_pole_norm.{u_1} {K : Type u_1} [Field K] {p : ℕ} [Fact (Nat.Prime p)] [CharP K p] [DecidableEq K]
+  {χ : K → ℂ} (hχ : PrimeFactors.PrimeCharacter χ) {s : Finset K} {f : K → K} (hf : PrimeFactors.IsPoleSupport f s)
+  (hs : s.card = 1) (hF : ∀ (x : K), f (x ^ p) = f x ^ p) : ‖∑ i ∈ Finset.range p, PrimeFactors.localWave χ s f ↑i‖ = 1
+PrimeFactors.simplePoleWeil_of_polynomialFraction (bw : PrimeFactors.PolynomialFractionWeil) :
+  PrimeFactors.SimplePoleWeil
+def PrimeFactors.FirstMoment : (ℕ → ℝ) → Prop :=
+fun w =>
+  Filter.Tendsto (fun X => (∑ p ∈ PrimeFactors.primeThrough X, w p * Real.log ↑p) / Real.log X) Filter.atTop (nhds 1)
+PrimeFactors.root_firstMoment {F : Polynomial ℤ} (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  PrimeFactors.FirstMoment (PrimeFactors.rootWeight F)
+PrimeFactors.prime_band_asymptotic {F : Polynomial ℤ} (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F))
+  {a b : ℝ} (ha : 0 < a) (hab : a < b) :
+  Filter.Tendsto (fun X => ∑ p ∈ PrimeFactors.primeBand a b X, PrimeFactors.rootWeight F p) Filter.atTop
+    (nhds (Real.log (b / a)))
+PrimeFactors.smallMean_irreducible {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) : PrimeFactors.SmallPrimeMean F
+'PrimeFactors.root_firstMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFactors.smallMean_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PrimeFactors.Lemma22 : Polynomial ℤ → ℕ → Prop :=
+fun F d =>
+  ∃ A,
+    0 < A ∧
+      ∀ᶠ (X : ℝ) in Filter.atTop,
+        ∀ b ∈ PrimeFactors.boxes (PrimeFactors.samples F d X) X,
+          ∀ (h : ℕ),
+            1 ≤ h →
+              ↑h ≤ PrimeFactors.boxB d X b ^ PrimeFactors.saving d →
+                ‖PrimeFactors.boxSum F d X b h‖ ≤
+                  A * PrimeFactors.boxB d X b ^ (↑d - PrimeFactors.saving d) * PrimeFactors.boxY d X b
+def PrimeFactors.boxSum : Polynomial ℤ → ℕ → ℝ → ℕ × ℕ → ℕ → ℂ :=
+fun F d X b h =>
+  ∑ i ∈ PrimeFactors.block (PrimeFactors.samples F d X) X b, PrimeFactors.phase (↑h * PrimeFactors.location i)
+def PrimeFactors.IndexInput : Polynomial ℤ → ℕ → Prop :=
+fun F d =>
+  ∃ C,
+    1 ≤ C ∧
+      ∀ᶠ (X : ℝ) in Filter.atTop,
+        ∀ b ∈ PrimeFactors.boxes (PrimeFactors.samples F d X) X,
+          ∀ (h : ℕ),
+            1 ≤ h →
+              ↑h ≤ PrimeFactors.boxB d X b ^ PrimeFactors.saving d →
+                PrimeFactors.IndexedBox d (PrimeFactors.boxB d X b) (PrimeFactors.boxY d X b) C h
+                  (PrimeFactors.block (PrimeFactors.samples F d X) X b)
+def PrimeFactors.IndexedBox : ℕ → ℝ → ℝ → ℝ → ℕ → Finset PrimeFactors.Sample → Prop :=
+fun d B Y C h s =>
+  ∃ n r T φ,
+    ↑n ≤ C * B ^ (↑d - 1) ∧
+      (∀ i ∈ Finset.range n, (r i).bounds d B Y C PrimeFactors.RationalData) ∧
+        T ⊆ s ∧
+          ↑(s \ T).card ≤ C * B ^ (↑d - 0.48) * Y ∧
+            Set.InjOn φ ↑T ∧
+              (∀ a ∈ T, φ a ∈ PrimeFactors.slots n r B) ∧
+                (∀ x ∈ PrimeFactors.slots n r B, x ∉ Finset.image φ T → PrimeFactors.slotValue r x = 0) ∧
+                  ∀ i ∈ T, PrimeFactors.PhaseData d B C h i (PrimeFactors.slotValue r (φ i))
+def PrimeFactors.PhaseData : ℕ → ℝ → ℝ → ℕ → PrimeFactors.Sample → ℂ → Prop :=
+fun d B C h i z =>
+  have p := ↑i.fst.1;
+  have Q := ↑(∏ q ∈ i.fst.2, q);
+  have ν := ↑i.snd;
+  ∃ b j s G r m u v,
+    1 ≤ b ∧
+      IsCoprime b p ∧
+        IsCoprime b Q ∧
+          IsCoprime p Q ∧
+            IsCoprime j Q ∧
+              m = j * p ∧
+                s ≡ Q [ZMOD b] ∧
+                  b * ν ≡ G [ZMOD p] ∧
+                    ν ≡ r [ZMOD Q] ∧
+                      u * s * p ≡ -(↑h * G) [ZMOD b] ∧
+                        v * b * m ≡ ↑h * j * (b * r - G) [ZMOD Q] ∧
+                          |↑G| ≤ C * B ^ ((↑(PrimeFactors.width d) - 2) / 2) ∧
+                            z = PrimeFactors.phase (↑u / ↑b) * PrimeFactors.phase (↑v / ↑Q)
+def PrimeFactors.RationalData : ℕ → ℝ → (ℤ → ℂ) → Prop :=
+fun d B f =>
+  ∃ p P W,
+    f = PrimeFactors.withFactors P W ∧
+      P.length ≤ 2 * (d * (d - 1)) + 3 ∧
+        B ^ 0.48 ≤ ↑p ∧
+          ↑p ≤ B ^ 0.52 ∧
+            (∀ e ∈ P, ↑e.1 ≤ B ^ 0.52 ∧ (∀ (t : ℤ), ‖e.2 t‖ ≤ 1) ∧ Function.Periodic e.2 ↑e.1) ∧
+              Nat.Prime p ∧ (∀ q ∈ List.map Prod.fst P, Nat.Prime q ∧ p ≠ q) ∧ PrimeFactors.SplitFactor p d W
+def PrimeFactors.SplitFactor : ℕ → ℕ → (ℤ → ℂ) → Prop :=
+fun p d W =>
+  ∃ L x,
+    ∃ (_ : CharP L p),
+      ∃ x_2 χ R z₀ c D u g,
+        PrimeFactors.PrimeCharacter χ ∧
+          R.card = d ∧
+            z₀ ∈ R ∧
+              g.natDegree < R.card ∧
+                D ≠ 0 ∧
+                  c ≠ 0 ∧
+                    (∀ z ∈ R, Polynomial.eval (u z) g = D * z) ∧
+                      (∀ z ∈ R, z ^ p ∈ R) ∧
+                        (∀ z ∈ R, u (z ^ p) = u z ^ p) ∧
+                          z₀ ^ p = z₀ ∧
+                            c ^ p = c ∧
+                              D ^ p = D ∧
+                                W =
+                                  PrimeFactors.rationalWave χ (Finset.image (fun z => -u z) R)
+                                    (Polynomial.C c * (Polynomial.C (D * z₀) - g.comp (-Polynomial.X)))
+PrimeFactors.actual_index_input {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) : PrimeFactors.IndexInput F d
+'PrimeFactors.actual_index_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.short_parametrization_of_irreducible {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  ∃ K x,
+    ∃ (x_1 : NumberField K),
+      ∃ θ,
+        Algebra.adjoin ℚ {↑θ} = ⊤ ∧
+          minpoly ℤ θ = F.integralNormalization ∧
+            (minpoly ℤ θ).natDegree = d ∧
+              ∃ c M,
+                0 < c ∧
+                  0 < M ∧
+                    ∀ (B : ℝ) (p : ℕ) (r : ℤ),
+                      1 ≤ B →
+                        B ^ d ≤ ↑p →
+                          ↑p < 2 * B ^ d →
+                            c < ↑p →
+                              Nat.Prime p →
+                                ↑p ∣ Polynomial.eval r F →
+                                  ∃ t j U, PrimeFactors.ShortParameters θ d B p (F.leadingCoeff * r) c M t j U
+'PrimeFactors.short_parametrization_of_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.discarded_count {F : Polynomial ℤ} {d : ℕ} {X C K : ℝ} {k : ℕ × ℕ} {s : Finset PrimeFactors.Sample}
+  (b : ℕ → ℕ → ℤ) (hd : 2 ≤ d) (hdeg : F.natDegree = d) (hx : 1 < X) (hl : 3 ≤ Real.log X)
+  (hlarge : ↑F.leadingCoeff.natAbs < X ^ PrimeFactors.lowerExp d) (hB : 1 < PrimeFactors.boxB d X k)
+  (hC : C ≤ PrimeFactors.boxB d X k) (hK0 : 0 ≤ K) (hs : s ⊆ PrimeFactors.block (PrimeFactors.samples F d X) X k)
+  (hb :
+    ∀ i ∈ s,
+      PrimeFactors.sampleParameter b i ≠ 0 ∧
+        |↑(PrimeFactors.sampleParameter b i)| ≤ C * PrimeFactors.boxB d X k ^ ((↑(PrimeFactors.width d) - 2) / 2))
+  (hK : ↑(Finset.image (PrimeFactors.sampleParameter b) s).card ≤ K * PrimeFactors.boxB d X k ^ (↑d - 1)) :
+  ↑(s \ PrimeFactors.retained s b).card ≤
+    PrimeFactors.discardCoeff d K * PrimeFactors.boxB d X k ^ (↑d - 0.48) * PrimeFactors.boxY d X k
+PrimeFactors.norm_split {K : Type} [Field K] [NumberField K] {θ : NumberField.RingOfIntegers K} {d : ℕ}
+  (hθ : Algebra.adjoin ℚ {↑θ} = ⊤) (hd : (minpoly ℤ θ).natDegree = d) :
+  ∀ᶠ (q : ℕ) in Filter.atTop,
+    Nat.Prime q →
+      ∃ L x,
+        ∃ (_ : CharP L q) (_ : Finite L),
+          ∃ R,
+            R.card = d ∧
+              (∀ (z : L), z ∈ R ↔ Polynomial.eval z (Polynomial.map (Int.castRingHom L) (minpoly ℤ θ)) = 0) ∧
+                (∀ (r : ℤ), ↑q ∣ Polynomial.eval r (minpoly ℤ θ) → ↑r ∈ R) ∧
+                  (∀ z ∈ R, z ^ q ∈ R) ∧
+                    ∀ (U g : Polynomial ℤ) (D : ℤ),
+                      (Polynomial.aeval ((Polynomial.aeval θ) U)) g = ↑D * θ →
+                        ∃ u,
+                          (∀ (z : L), u z = Polynomial.eval z (Polynomial.map (Int.castRingHom L) U)) ∧
+                            (∀ z ∈ R, Polynomial.eval (u z) (Polynomial.map (Int.castRingHom L) g) = ↑D * z) ∧
+                              (∀ z ∈ R, u (z ^ q) = u z ^ q) ∧
+                                ∀ (t : ℤ), ↑((Algebra.norm ℤ) (↑t + (Polynomial.aeval θ) U)) = ∏ z ∈ R, (↑t + u z)
+PrimeFactors.lemma33_of_weil {p d : ℕ} {W : ℤ → ℂ} (bw : PrimeFactors.SimplePoleWeil) (hp : Nat.Prime p) (hd : 2 ≤ d)
+  (h : PrimeFactors.SplitFactor p d W) {H : ℕ} {qs : List ℕ} (hh : H < p) (hq : ∀ q ∈ qs, Nat.Prime q ∧ p ≠ q)
+  (hsize : (d - 1) * 2 ^ qs.length < p) (vs : List ℤ) (hv : PrimeFactors.ValidShifts H qs vs) :
+  ‖∑ i ∈ Finset.range p, PrimeFactors.iterDiff vs W ↑i‖ ≤
+    (2 * (↑d - 1) * 2 ^ qs.length - 2) * √↑p + 1 + ↑d * 2 ^ qs.length
+'PrimeFactors.lemma33_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.correlation_of_complete_bound {d p : ℕ} {B : ℝ} (P : List PrimeFactors.PeriodFactor) (W : ℤ → ℂ)
+  (hB : 1 ≤ B) (hk : P.length ≤ 2 * (d * (d - 1)) + 3) (hlo : B ^ 0.48 ≤ ↑p) (hhi : ↑p ≤ B ^ 0.52)
+  (hf : ∀ e ∈ P, ↑e.1 ≤ B ^ 0.52 ∧ (∀ (t : ℤ), ‖e.2 t‖ ≤ 1) ∧ Function.Periodic e.2 ↑e.1) (hw : ∀ (t : ℤ), ‖W t‖ ≤ 1)
+  (hper : Function.Periodic W ↑p)
+  (hfull :
+    ∀ (vs : List ℤ),
+      PrimeFactors.ValidShifts (PrimeFactors.shiftCount B) (List.map Prod.fst P) vs →
+        ‖∑ i ∈ Finset.range p, PrimeFactors.iterDiff vs W ↑i‖ ≤
+          (2 * (↑d - 1) * 2 ^ P.length - 2) * √↑p + 1 + ↑d * 2 ^ P.length) :
+  ‖∑ t ∈ PrimeFactors.correlationInterval B, PrimeFactors.withFactors P W t‖ ≤
+    PrimeFactors.decayConstant d (PrimeFactors.completeCoeff d) *
+      B ^ (1 - 16 * ↑(PrimeFactors.scale d) * PrimeFactors.delta d)
+def PrimeFactors.SimplePoleWeil : Prop :=
+∀ (p : ℕ) [Fact (Nat.Prime p)] (K : Type) [inst : Field K] [CharP K p] [inst_2 : DecidableEq K] (χ : K → ℂ),
+  PrimeFactors.PrimeCharacter χ →
+    ∀ (s : Finset K) (f : K → K),
+      PrimeFactors.IsPoleSupport f s →
+        1 ≤ s.card →
+          s.card < p →
+            (∀ (x : K), f (x ^ p) = f x ^ p) →
+              ‖∑ i ∈ Finset.range p, PrimeFactors.localWave χ s f ↑i‖ ≤ (2 * ↑s.card - 2) * √↑p + 1
+def PrimeFactors.FordQian : Polynomial ℤ → Prop :=
+fun F =>
+  ∃ b c D,
+    0 < c ∧
+      0 < D ∧
+        ∀ᶠ (y : ℝ) in Filter.atTop,
+          |∑ l ∈ PrimeFactors.primeThrough y, PrimeFactors.rootWeight F l - Real.log (Real.log y) - b| ≤
+            D * Real.exp (-c * √(Real.log y))
+def PrimeFactors.rho : Polynomial ℤ → ℕ → ℕ :=
+fun F q => {r ∈ Finset.range q | ↑q ∣ Polynomial.eval (↑r) F}.card
+def PrimeFactors.rootWeight : Polynomial ℤ → ℕ → ℝ :=
+fun F p => ↑(PrimeFactors.rho F p) / ↑p
+def PrimeFactors.idealMangoldt : (K : Type) → [inst : Field K] → [NumberField K] → ℕ → ℝ :=
+fun K [Field K] [NumberField K] n =>
+  ∑ p ∈ PrimeFactors.primeThrough ↑n,
+    ∑ P ∈ PrimeFactors.overPrime K p,
+      ∑ k ∈ Finset.Icc 1 n, if Ideal.absNorm P ^ k = n then Real.log ↑(Ideal.absNorm P) else 0
+structure PrimeFactors.ZFInput (H : ℂ → ℂ) (a : ℝ) : Prop
+number of parameters: 2
+fields:
+  PrimeFactors.ZFInput.ha : 0 < a
+  PrimeFactors.ZFInput.hol : ∀ (s : ℂ), 1 - a < s.re → DifferentiableAt ℂ H s
+  PrimeFactors.ZFInput.growth : ∃ C, 1 ≤ C ∧ ∀ (s : ℂ), 1 - a < s.re → s.re ≤ 4 → ‖H s‖ ≤ C * (‖s‖ + 2) ^ C
+  PrimeFactors.ZFInput.one : H 1 ≠ 0
+  PrimeFactors.ZFInput.right : ∀ (s : ℂ), 1 < s.re → H s ≠ 0
+  PrimeFactors.ZFInput.lower : ∀ (σ : ℝ), 1 < σ → ∃ c, 0 < c ∧ ∀ (s : ℂ), s.re = σ → c ≤ ‖H s‖
+  PrimeFactors.ZFInput.pos : ∀ (σ t : ℝ),
+      1 < σ →
+        0 ≤
+          3 * (PrimeFactors.zfLog H ↑σ).re + 4 * (PrimeFactors.zfLog H (↑σ + ↑t * Complex.I)).re +
+            (PrimeFactors.zfLog H (↑σ + ↑(2 * t) * Complex.I)).re
+constructor:
+  PrimeFactors.ZFInput.mk {H : ℂ → ℂ} {a : ℝ} (ha : 0 < a) (hol : ∀ (s : ℂ), 1 - a < s.re → DifferentiableAt ℂ H s)
+    (growth : ∃ C, 1 ≤ C ∧ ∀ (s : ℂ), 1 - a < s.re → s.re ≤ 4 → ‖H s‖ ≤ C * (‖s‖ + 2) ^ C) (one : H 1 ≠ 0)
+    (right : ∀ (s : ℂ), 1 < s.re → H s ≠ 0) (lower : ∀ (σ : ℝ), 1 < σ → ∃ c, 0 < c ∧ ∀ (s : ℂ), s.re = σ → c ≤ ‖H s‖)
+    (pos :
+      ∀ (σ t : ℝ),
+        1 < σ →
+          0 ≤
+            3 * (PrimeFactors.zfLog H ↑σ).re + 4 * (PrimeFactors.zfLog H (↑σ + ↑t * Complex.I)).re +
+              (PrimeFactors.zfLog H (↑σ + ↑(2 * t) * Complex.I)).re) :
+    PrimeFactors.ZFInput H a
+def PrimeFactors.PrimeRootEstimate : Polynomial ℤ → Prop :=
+fun F =>
+  ∃ c,
+    Filter.Tendsto (fun y => ∑ p ∈ PrimeFactors.primeThrough y, PrimeFactors.rootWeight F p - Real.log (Real.log y))
+      Filter.atTop (nhds c)
+def PrimeFactors.SeparationInput : Polynomial ℤ →
+  ℕ → optParam PrimeFactors.LocalCondition PrimeFactors.CompleteData → Prop :=
+fun F d D =>
+  ∃ C,
+    1 ≤ C ∧
+      ∀ᶠ (X : ℝ) in Filter.atTop,
+        ∀ b ∈ PrimeFactors.boxes (PrimeFactors.samples F d X) X,
+          ∀ (h : ℕ),
+            1 ≤ h →
+              ↑h ≤ PrimeFactors.boxB d X b ^ PrimeFactors.saving d →
+                PrimeFactors.Separated d (PrimeFactors.boxB d X b) (PrimeFactors.boxY d X b) C
+                  (PrimeFactors.boxSum F d X b h) D
+def PrimeFactors.RectangleError : Polynomial ℤ → ℕ → Prop :=
+fun F d =>
+  PrimeFactors.Discrepancy (PrimeFactors.delta d) (PrimeFactors.normalizedCount F d) (PrimeFactors.localMass F d)
+PrimeFactors.ford_qian {F : Polynomial ℤ} (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  PrimeFactors.FordQian F
+'PrimeFactors.ford_qian' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.ford_qian_explicit {F : Polynomial ℤ} (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  ∃ b c D,
+    0 < c ∧
+      0 < D ∧
+        ∃ y₀,
+          ∀ (y : ℝ),
+            y₀ ≤ y →
+              |∑ p ∈ Finset.range (⌊y⌋₊ + 1) with Nat.Prime p, ↑(PrimeFactors.rho F p) / ↑p - Real.log (Real.log y) -
+                    b| ≤
+                D * Real.exp (-c * √(Real.log y))
+'PrimeFactors.ford_qian_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.prime_ideal_theorem (K : Type) [Field K] [NumberField K] :
+  ∃ a C,
+    0 < a ∧
+      0 < C ∧
+        ∀ᶠ (x : ℝ) in Filter.atTop,
+          |∑ n ∈ Finset.Icc 1 ⌊x⌋₊, PrimeFactors.idealMangoldt K n - x| ≤ C * x * Real.exp (-a * √(Real.log x))
+'PrimeFactors.prime_ideal_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.idealA_landau (K : Type) [Field K] [NumberField K] :
+  ∃ C,
+    0 < C ∧
+      ∀ (x : ℝ),
+        1 ≤ x →
+          |PrimeFactors.idealA K x - NumberField.dedekindZeta_residue K * x| ≤ C * x ^ (1 - (↑(Module.finrank ℚ K))⁻¹)
+'PrimeFactors.idealA_landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.ideal_continuation (K : Type) [Field K] [NumberField K] :
+  ∃ H a,
+    0 < a ∧
+      (∀ (s : ℂ), 1 - a < s.re → DifferentiableAt ℂ H s) ∧
+        (∃ C, 1 ≤ C ∧ ∀ (s : ℂ), 1 - a < s.re → s.re ≤ 4 → ‖H s‖ ≤ C * (‖s‖ + 2) ^ C) ∧
+          H 1 ≠ 0 ∧ ∀ (s : ℂ), 1 < s.re → H s = (s - 1) * NumberField.dedekindZeta K s
+'PrimeFactors.ideal_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.idealMangoldt_mul (K : Type) [Field K] [NumberField K] {s : ℂ} (hs : 1 < s.re) :
+  LSeries (fun n => ↑(PrimeFactors.idealMangoldt K n)) s * NumberField.dedekindZeta K s =
+    -deriv (NumberField.dedekindZeta K) s
+'PrimeFactors.idealMangoldt_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.ideal_ZF {K : Type} [Field K] [NumberField K] {H : ℂ → ℂ} {a : ℝ} (ha : 0 < a)
+  (hol : ∀ (s : ℂ), 1 - a < s.re → DifferentiableAt ℂ H s)
+  (hg : ∃ C, 1 ≤ C ∧ ∀ (s : ℂ), 1 - a < s.re → s.re ≤ 4 → ‖H s‖ ≤ C * (‖s‖ + 2) ^ C) (hone : H 1 ≠ 0)
+  (he : ∀ (s : ℂ), 1 < s.re → H s = (s - 1) * NumberField.dedekindZeta K s) :
+  PrimeFactors.ZFInput H a ∧
+    ∀ (s : ℂ), 1 < s.re → PrimeFactors.zfLog H s = LSeries (fun n => ↑(PrimeFactors.idealMangoldt K n)) s
+'PrimeFactors.ideal_ZF' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.zero_free {H : ℂ → ℂ} {a : ℝ} (h : PrimeFactors.ZFInput H a) :
+  ∃ b C,
+    0 < b ∧
+      0 < C ∧
+        ∀ᶠ (T : ℝ) in Filter.atTop,
+          ∀ (s : ℂ),
+            1 - b / Real.log T ≤ s.re → s.re ≤ 2 → |s.im| ≤ T → H s ≠ 0 ∧ ‖deriv H s / H s‖ ≤ C * Real.log T ^ 2
+'PrimeFactors.zero_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.Perron.smooth_identity {f : ℕ → ℝ} {G : ℂ → ℂ} {x σ : ℝ} (hx : 1 ≤ x) (hs : 1 < σ)
+  (hi :
+    MeasureTheory.Integrable (fun t => PrimeFactors.Perron.integrand G x (PrimeFactors.Perron.line σ t))
+      MeasureTheory.volume)
+  (hf : LSeriesSummable (PrimeFactors.Perron.coeff f) ↑σ)
+  (he : ∀ (z : ℂ), 1 < z.re → 1 / (z - 1) - G z = LSeries (PrimeFactors.Perron.coeff f) z) :
+  |PrimeFactors.Perron.smoothed f x - (x - 1) ^ 2 / 2| ≤
+    x * ‖∫ (t : ℝ), PrimeFactors.Perron.integrand G x (PrimeFactors.Perron.line σ t)‖
+'PrimeFactors.Perron.smooth_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.Perron.shift {x T l σ C D : ℝ} (hx : 1 ≤ x) (ht : 0 < T) (hl : 1 / 2 ≤ l) (hl' : l ≤ 1) (hs : 1 < σ)
+  (hs' : σ ≤ 2) (hC : 0 < C) (hD : 0 < D) (G : ℂ → ℂ)
+  (hbox : ∀ (z : ℂ), l ≤ z.re → z.re ≤ σ → |z.im| ≤ T → DifferentiableAt ℂ G z ∧ ‖G z‖ ≤ C * T)
+  (hdr : ∀ (t : ℝ), DifferentiableAt ℂ G (PrimeFactors.Perron.line σ t))
+  (hbr : ∀ (t : ℝ), ‖G (PrimeFactors.Perron.line σ t)‖ ≤ D / (σ - 1)) :
+  ‖∫ (t : ℝ), PrimeFactors.Perron.integrand G x (PrimeFactors.Perron.line σ t)‖ ≤
+    (24 * C + 8 * D) * (T ^ 2 * x ^ l + x ^ σ / ((σ - 1) * T))
+'PrimeFactors.Perron.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.Perron.quantitative_pnt {H : ℂ → ℂ} {a : ℝ} (h : PrimeFactors.ZFInput H a) (f : ℕ → ℝ)
+  (hf : ∀ (n : ℕ), 0 ≤ f n) (hs : ∀ (z : ℂ), 1 < z.re → LSeriesSummable (PrimeFactors.Perron.coeff f) z)
+  (he : ∀ (z : ℂ), 1 < z.re → PrimeFactors.zfLog H z = LSeries (PrimeFactors.Perron.coeff f) z) :
+  ∃ a C,
+    0 < a ∧
+      0 < C ∧ ∀ᶠ (x : ℝ) in Filter.atTop, |∑ n ∈ Finset.Icc 1 ⌊x⌋₊, f n - x| ≤ C * x * Real.exp (-a * √(Real.log x))
+'PrimeFactors.Perron.quantitative_pnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.idealMangoldt_degreeOne (K : Type) [Field K] [NumberField K] {x : ℝ} (hx : 1 ≤ x) :
+  |∑ n ∈ Finset.Icc 1 ⌊x⌋₊, PrimeFactors.idealMangoldt K n -
+        ∑ p ∈ PrimeFactors.primeThrough x, ↑(PrimeFactors.degreeOne K p) * Real.log ↑p| ≤
+    ↑(Module.finrank ℚ K) * (√x * Real.log x)
+'PrimeFactors.idealMangoldt_degreeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.idealMangoldt_to_fq {F : Polynomial ℤ} (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F))
+  (h :
+    ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K],
+      ∃ a C,
+        0 < a ∧
+          0 < C ∧
+            ∀ᶠ (x : ℝ) in Filter.atTop,
+              |∑ n ∈ Finset.Icc 1 ⌊x⌋₊, PrimeFactors.idealMangoldt K n - x| ≤ C * x * Real.exp (-a * √(Real.log x))) :
+  PrimeFactors.FordQian F
+'PrimeFactors.idealMangoldt_to_fq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.fordQian_of_theta_exp {F : Polynomial ℤ}
+  (h :
+    ∃ a C,
+      0 < a ∧
+        0 < C ∧
+          ∀ᶠ (x : ℝ) in Filter.atTop,
+            |∑ p ∈ PrimeFactors.primeThrough x, ↑(PrimeFactors.rho F p) * Real.log ↑p - x| ≤
+              C * x * Real.exp (-a * √(Real.log x))) :
+  PrimeFactors.FordQian F
+'PrimeFactors.fordQian_of_theta_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.theorem11_elementary {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  have ε :=
+    1 / (8 * (↑d - 1) * ↑(d * (d - 1) + 2).factorial * 2 ^ ((d ^ 2 + d + 2) * (d + 1))) *
+      Real.log (1 + 1 / (80 * ↑(d ^ 2 + d + 2) * 4 ^ (d * (d - 1) + 2) + 1)) ^ (d * (d - 1) + 3);
+  ∃ X₀,
+    ∀ (X : ℝ),
+      X₀ ≤ X →
+        6 * (↑d - 1) * ε * X ≤
+          ↑{n ∈ Finset.Ioc ⌊X⌋₊ ⌊2 * X⌋₊ | ↑n ^ (1 + ε) < ↑(PrimeFactors.largestPrime (Polynomial.eval (↑n) F))}.card
+'PrimeFactors.theorem11_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.bombieri_weil : PrimeFactors.PolynomialFractionWeil
+'PrimeFactors.bombieri_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.simplePoleWeil : PrimeFactors.SimplePoleWeil
+'PrimeFactors.simplePoleWeil' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.BW.trace_bound (p : ℕ) [Fact (Nat.Prime p)] (A B : Polynomial (ZMod p)) (hb : B.Monic) (hsq : Squarefree B)
+  (hcop : IsCoprime A B) (hlt : A.natDegree < B.natDegree) :
+  ∃ C,
+    0 ≤ C ∧
+      ∀ (n : ℕ) (c : PrimeFactors.BWField p),
+        ↑{x ∈ PrimeFactors.bwFixed p (n + 1) |
+                (Polynomial.aeval x) B ≠ 0 ∧
+                  ∑ i ∈ Finset.range (n + 1), ((Polynomial.aeval x) A / (Polynomial.aeval x) B) ^ p ^ i = c}.card ≤
+          ↑(p ^ n) + C * √(↑(p ^ n) * ↑p)
+'PrimeFactors.BW.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.bw_recurrence (p : ℕ) [Fact (Nat.Prime p)] (w : PrimeFactors.BWField p → ℂ) (n : ℕ) :
+  (↑n + 1) * PrimeFactors.bwCoeff p w (n + 1) =
+    ∑ i ∈ Finset.range (n + 1), PrimeFactors.bwCoeff p w (n - i) * PrimeFactors.bwSum p w (i + 1)
+'PrimeFactors.bw_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.bw_terminate (p : ℕ) [Fact (Nat.Prime p)] (χ : PrimeFactors.BWField p → ℂ)
+  (hχ : PrimeFactors.PrimeCharacter χ) (A B : Polynomial (ZMod p)) (hb : B.Monic) (hsq : Squarefree B)
+  (hcop : IsCoprime A B) (hlt : A.natDegree < B.natDegree) (hd : 2 ≤ B.natDegree) (hsmall : B.natDegree < p) :
+  (∀ (n : ℕ), 2 * B.natDegree ≤ n → PrimeFactors.bwCoeff p (PrimeFactors.bwRational p χ A B) n = 0) ∧
+    ∑ i ∈ Finset.range (2 * B.natDegree), PrimeFactors.bwCoeff p (PrimeFactors.bwRational p χ A B) i = 0
+'PrimeFactors.bw_terminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.power_bound {S a : ℕ → ℂ} {p d : ℕ} (hp : 2 ≤ p) (hd : 2 ≤ d) (ha : a 0 = 1)
+  (hvan : ∀ (n : ℕ), 2 * d ≤ n → a n = 0) (hsum : ∑ i ∈ Finset.range (2 * d), a i = 0)
+  (hrec : ∀ (n : ℕ), (↑n + 1) * a (n + 1) = ∑ i ∈ Finset.range (n + 1), a (n - i) * S (i + 1))
+  (hg : ∃ C, ∀ (n : ℕ), ‖S (n + 1)‖ ≤ C * √(↑p ^ (n + 1))) : ‖S 1‖ ≤ (2 * ↑d - 2) * √↑p + 1
+'PrimeFactors.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.sharp_phase_error {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  ∃ C A,
+    1 ≤ C ∧
+      0 < A ∧
+        ∀ᶠ (X : ℝ) in Filter.atTop,
+          ∀ b ∈ PrimeFactors.boxes (PrimeFactors.samples F d X) X,
+            ∀ (h : ℕ),
+              1 ≤ h →
+                ↑h ≤ PrimeFactors.boxB d X b ^ PrimeFactors.saving d →
+                  ∃ a,
+                    PrimeFactors.ConcreteBox d (PrimeFactors.boxB d X b) (PrimeFactors.boxY d X b) C h
+                        (PrimeFactors.block (PrimeFactors.samples F d X) X b) a ∧
+                      PrimeFactors.keptPhaseError (PrimeFactors.block (PrimeFactors.samples F d X) X b) a h ≤
+                        A * PrimeFactors.boxB d X b ^ (-(1 / 4)) * PrimeFactors.boxY d X b
+'PrimeFactors.sharp_phase_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.lemma32_pointwise {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  PrimeFactors.SeparationInput F d PrimeFactors.RationalData
+'PrimeFactors.lemma32_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.lemma33 {p d : ℕ} {W : ℤ → ℂ} (hp : Nat.Prime p) (hd : 2 ≤ d) (h : PrimeFactors.SplitFactor p d W) {H : ℕ}
+  {qs : List ℕ} (hh : H < p) (hq : ∀ q ∈ qs, Nat.Prime q ∧ p ≠ q) (hsize : (d - 1) * 2 ^ qs.length < p) (vs : List ℤ)
+  (hv : PrimeFactors.ValidShifts H qs vs) :
+  ‖∑ i ∈ Finset.range p, PrimeFactors.iterDiff vs W ↑i‖ ≤
+    (2 * (↑d - 1) * 2 ^ qs.length - 2) * √↑p + 1 + ↑d * 2 ^ qs.length
+'PrimeFactors.lemma33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.lemma34 {d : ℕ} {B : ℝ} {f : ℤ → ℂ} (hd : 2 ≤ d) (hB : 1 < B)
+  (hlarge : ↑((d - 1) * 2 ^ (2 * (d * (d - 1)) + 3)) < B ^ 0.48) (h : PrimeFactors.RationalData d B f) :
+  ‖∑ t ∈ PrimeFactors.correlationInterval B, f t‖ ≤
+    PrimeFactors.decayConstant d (PrimeFactors.completeCoeff d) *
+      B ^ (1 - 16 * ↑(PrimeFactors.scale d) * PrimeFactors.delta d)
+'PrimeFactors.lemma34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.lemma22_pointwise {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) : PrimeFactors.Lemma22 F d
+'PrimeFactors.lemma22_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.erdos_turan.{u_1} {ι : Type u_1} {s : Finset ι} {z : ι → ℝ} {H L : ℕ} (hH : 1 ≤ H) (hL : 2 * H ≤ L)
+  (hz : ∀ i ∈ s, 0 ≤ z i ∧ z i < 1) (hgrid : ∀ i ∈ s, ∃ r, z i = PrimeFactors.grid L r) :
+  PrimeFactors.FixedIntervals s z (132 * ↑s.card / ↑H + 8 * PrimeFactors.weightedFourier s z H)
+'PrimeFactors.erdos_turan' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.sharp_discrepancy {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hf : PrimeFactors.Lemma22 F d) : PrimeFactors.RectangleError F d
+'PrimeFactors.sharp_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.prime_duplicate_isBigOWith {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  Asymptotics.IsBigOWith (↑((PrimeFactors.width d).choose 2) * ↑d) Filter.atTop
+    (fun X =>
+      PrimeFactors.duplicateError (PrimeFactors.primeBand (PrimeFactors.lowerExp d) (PrimeFactors.upperExp d) X)
+        (PrimeFactors.rootWeight F) (PrimeFactors.width d))
+    fun X => X ^ (-PrimeFactors.lowerExp d)
+'PrimeFactors.prime_duplicate_isBigOWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.norm_cube (K : Type) [Field K] [NumberField K] :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ D,
+        1 ≤ D ∧
+          ∀ (T : ℕ),
+            1 ≤ T →
+              ∃ s,
+                s.card = T ^ Module.finrank ℚ K ∧
+                  (∀ x ∈ s,
+                      ↑T ^ Module.finrank ℚ K ≤ ↑(Ideal.absNorm (Ideal.span {x})) ∧
+                        ↑(Ideal.absNorm (Ideal.span {x})) ≤ C * ↑T ^ Module.finrank ℚ K) ∧
+                    ∀ (J : Ideal (NumberField.RingOfIntegers K)),
+                      J ≠ ⊥ →
+                        ↑(Ideal.absNorm J) ≤ C * ↑T ^ Module.finrank ℚ K →
+                          |↑{x ∈ s | x ∈ J}.card / ↑T ^ Module.finrank ℚ K - 1 / ↑(Ideal.absNorm J)| ≤
+                            D / ↑T * ↑(Ideal.absNorm J) ^ (1 / ↑(Module.finrank ℚ K) - 1)
+'PrimeFactors.norm_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.degreePrimeSum_bounded (K : Type) [Field K] [NumberField K] :
+  ∃ A, 0 < A ∧ ∀ᶠ (y : ℝ) in Filter.atTop, |PrimeFactors.degreePrimeSum K y - Real.log y| ≤ A
+'PrimeFactors.degreePrimeSum_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.weighted_prime_roots {F : Polynomial ℤ} (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  ∃ A,
+    0 < A ∧
+      ∀ᶠ (y : ℝ) in Filter.atTop,
+        |∑ p ∈ PrimeFactors.primeThrough y, PrimeFactors.rootWeight F p * Real.log ↑p - Real.log y| ≤ A
+'PrimeFactors.weighted_prime_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.unweighted_prime_roots {F : Polynomial ℤ} (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  ∃ b D,
+    0 < D ∧
+      ∀ᶠ (y : ℝ) in Filter.atTop,
+        |∑ p ∈ PrimeFactors.primeThrough y, PrimeFactors.rootWeight F p - Real.log (Real.log y) - b| ≤ D / Real.log y
+'PrimeFactors.unweighted_prime_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.small_prime_asymptotic {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) (C : ℝ) (hC : 1 < C) :
+  ∃ A,
+    0 < A ∧
+      ∀ᶠ (X : ℝ) in Filter.atTop,
+        |∑ n ∈ PrimeFactors.window X, PrimeFactors.small (PrimeFactors.value F n) (C * X) - X * Real.log X| ≤ A * X
+'PrimeFactors.small_prime_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.indicator_error {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  ∃ D,
+    0 < D ∧
+      ∀ᶠ (X : ℝ) in Filter.atTop,
+        ↑(PrimeFactors.pairSet F d X).card - PrimeFactors.tau d * X - D * X / Real.log X ≤
+          ↑(PrimeFactors.goodSet F d X).card
+'PrimeFactors.indicator_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.proposition21_pointwise {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) : PrimeFactors.PairMean F d
+'PrimeFactors.proposition21_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.main_seven {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) (η : ℝ) :
+  0 < η → ∀ᶠ (X : ℝ) in Filter.atTop, (7 * PrimeFactors.tau d - η) * X ≤ ↑(PrimeFactors.goodSet F d X).card
+'PrimeFactors.main_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.main_seven_liminf {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  7 * PrimeFactors.tau d ≤ Filter.liminf (fun X => ↑(PrimeFactors.goodSet F d X).card / X) Filter.atTop
+'PrimeFactors.main_seven_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.main_pointwise : PrimeFactors.MainStatement
+'PrimeFactors.main_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.root_estimate_of_fq {F : Polynomial ℤ} (h : PrimeFactors.FordQian F) : PrimeFactors.PrimeRootEstimate F
+'PrimeFactors.root_estimate_of_fq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.weighted_of_fq {F : Polynomial ℤ} (h : PrimeFactors.FordQian F) :
+  ∃ A,
+    0 < A ∧
+      ∀ᶠ (y : ℝ) in Filter.atTop,
+        |∑ l ∈ PrimeFactors.primeThrough y, PrimeFactors.rootWeight F l * Real.log ↑l - Real.log y| ≤ A
+'PrimeFactors.weighted_of_fq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.paper_from_ford_qian {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) (hFQ : PrimeFactors.FordQian F) :
+  PrimeFactors.PositiveProportion F d
+'PrimeFactors.paper_from_ford_qian' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.theorem11_from_ford_qian {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) (hFQ : PrimeFactors.FordQian F) :
+  have ε :=
+    1 / (8 * (↑d - 1) * ↑(d * (d - 1) + 2).factorial * 2 ^ ((d ^ 2 + d + 2) * (d + 1))) *
+      Real.log (1 + 1 / (80 * ↑(d ^ 2 + d + 2) * 4 ^ (d * (d - 1) + 2) + 1)) ^ (d * (d - 1) + 3);
+  ∃ X₀,
+    ∀ (X : ℝ),
+      X₀ ≤ X →
+        6 * (↑d - 1) * ε * X ≤
+          ↑{n ∈ Finset.Ioc ⌊X⌋₊ ⌊2 * X⌋₊ | ↑n ^ (1 + ε) < ↑(PrimeFactors.largestPrime (Polynomial.eval (↑n) F))}.card
+'PrimeFactors.theorem11_from_ford_qian' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFactors.theorem11_averaged {F : Polynomial ℤ} {d : ℕ} (hd : 2 ≤ d) (hdeg : F.natDegree = d)
+  (hirr : Irreducible (Polynomial.map (Int.castRingHom ℚ) F)) :
+  have ε :=
+    1 / (8 * (↑d - 1) * ↑(d * (d - 1) + 2).factorial * 2 ^ ((d ^ 2 + d + 2) * (d + 1))) *
+      Real.log (1 + 1 / (80 * ↑(d ^ 2 + d + 2) * 4 ^ (d * (d - 1) + 2) + 1)) ^ (d * (d - 1) + 3);
+  ∃ X₀,
+    ∀ (X : ℝ),
+      X₀ ≤ X →
+        6 * (↑d - 1) * ε * X ≤
+          ↑{n ∈ Finset.Ioc ⌊X⌋₊ ⌊2 * X⌋₊ | ↑n ^ (1 + ε) < ↑(PrimeFactors.largestPrime (Polynomial.eval (↑n) F))}.card
+'PrimeFactors.theorem11_averaged' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Excluded 13 alternative inputs and proof paths for theorem11.
+Used in theorem11: PrimeFactors.theorem11_of_proportion
+Used in theorem11: PrimeFactors.theorem11_from_ford_qian
+Used in theorem11: PrimeFactors.good_iff_largestPrime
+Used in theorem11: PrimeFactors.FordQian
+Used in theorem11: PrimeFactors.weighted_of_fq
+Used in theorem11: PrimeFactors.root_estimate_of_fq
+Used in theorem11: PrimeFactors.paper_from_ford_qian
+Used in theorem11: PrimeFactors.proposition21_from_roots
+Used in theorem11: PrimeFactors.indicator_sharp
+Used in theorem11: PrimeFactors.indicator_count
+Used in theorem11: PrimeFactors.indicator_pointwise
+Used in theorem11: PrimeFactors.small_sharp
+Used in theorem11: PrimeFactors.small_linear_error
+Used in theorem11: PrimeFactors.rho_prime_power_bounded
+Used in theorem11: PrimeFactors.seven_lower_of_means
+Used in theorem11: PrimeFactors.weight_limit
+Used in theorem11: PrimeFactors.rootMean_of_closed
+Used in theorem11: PrimeFactors.band_limit
+Used in theorem11: PrimeFactors.localMass_limit_from_duplicates
+Used in theorem11: PrimeFactors.elementary_limit_from_duplicates
+Used in theorem11: PrimeFactors.prime_duplicate_bound_of_band
+Used in theorem11: PrimeFactors.prime_duplicate_error
+Used in theorem11: PrimeFactors.duplicate_error
+Used in theorem11: PrimeFactors.lemma22_pointwise
+Used in theorem11: PrimeFactors.lemma32_pointwise
+Used in theorem11: PrimeFactors.lemma33
+Used in theorem11: PrimeFactors.lemma34
+Used in theorem11: PrimeFactors.lemma33_of_weil
+Used in theorem11: PrimeFactors.residue_class_bound
+Used in theorem11: PrimeFactors.residue_class_saving
+Used in theorem11: PrimeFactors.fourier_from_classes
+Used in theorem11: PrimeFactors.concrete_boxes
+Used in theorem11: PrimeFactors.prime_support
+Used in theorem11: PrimeFactors.sharp_phase_error
+Used in theorem11: PrimeFactors.kept_phase_rows
+Used in theorem11: PrimeFactors.kept_phase_bound
+Used in theorem11: PrimeFactors.phaseData_sharp
+Used in theorem11: PrimeFactors.sum_slots_of_injection
+Used in theorem11: PrimeFactors.actual_assignment
+Used in theorem11: PrimeFactors.short_parametrization_of_irreducible
+Used in theorem11: PrimeFactors.short_polynomial
+Used in theorem11: PrimeFactors.short_polynomial_norm_bound
+Used in theorem11: PrimeFactors.shortCramer_bound
+Used in theorem11: PrimeFactors.norm_prime_parameter
+Used in theorem11: PrimeFactors.norm_split
+Used in theorem11: PrimeFactors.norm_aeval_eq_prod
+Used in theorem11: PrimeFactors.Assignment.active_unique
+Used in theorem11: PrimeFactors.Assignment.assign_inj
+Used in theorem11: PrimeFactors.Assignment.slot_phase
+Used in theorem11: PrimeFactors.Assignment.unassigned_zero
+Used in theorem11: PrimeFactors.discarded_count
+Used in theorem11: PrimeFactors.badP_count
+Used in theorem11: PrimeFactors.badQ_count
+Used in theorem11: PrimeFactors.splitFactor_localV
+Used in theorem11: PrimeFactors.rationalData_rowV
+Used in theorem11: PrimeFactors.rowV_prod
+Used in theorem11: PrimeFactors.lemma33_numerator
+Used in theorem11: PrimeFactors.lemma33_pole_count
+Used in theorem11: PrimeFactors.iterDiff_localWave
+Used in theorem11: PrimeFactors.simple_partial_fractions
+Used in theorem11: PrimeFactors.pole_fraction_descent
+Used in theorem11: PrimeFactors.simplePoleWeil
+Used in theorem11: PrimeFactors.simplePoleWeil_of_polynomialFraction
+Used in theorem11: PrimeFactors.single_pole_norm
+Used in theorem11: PrimeFactors.bombieri_weil
+Used in theorem11: PrimeFactors.BW.trace_bound
+Used in theorem11: PrimeFactors.BW.step_fibre
+Used in theorem11: PrimeFactors.BW.step_transfer
+Used in theorem11: PrimeFactors.BW.step_aux
+Used in theorem11: PrimeFactors.BW.trace_local
+Used in theorem11: PrimeFactors.BW.parameters
+Used in theorem11: PrimeFactors.BW.auxiliary
+Used in theorem11: PrimeFactors.BW.term_sum_ne
+Used in theorem11: PrimeFactors.BW.ordIdx_inj
+Used in theorem11: PrimeFactors.BW.count_order
+Used in theorem11: PrimeFactors.power_bound
+Used in theorem11: PrimeFactors.bw_terminate
+Used in theorem11: PrimeFactors.bw_terminate_of_twist
+Used in theorem11: PrimeFactors.bwWeight_log
+Used in theorem11: PrimeFactors.bwLogPhase_twist
+Used in theorem11: PrimeFactors.bw_recurrence
+Used in theorem11: PrimeFactors.bw_growth
+Used in theorem11: PrimeFactors.bw_extend
+Used in theorem11: PrimeFactors.bw_sum_one
+Used in theorem11: PrimeFactors.bw_initial
+Used in theorem11: PrimeFactors.correlation_of_complete_bound
+Used in theorem11: PrimeFactors.correlation_decay
+Used in theorem11: PrimeFactors.iterated_differencing
+Used in theorem11: PrimeFactors.van_der_corput_step
+Used in theorem11: PrimeFactors.sharp_discrepancy
+Used in theorem11: PrimeFactors.sharp_fixed
+Used in theorem11: PrimeFactors.sharp_block
+Used in theorem11: PrimeFactors.erdos_turan
+Used in theorem11: PrimeFactors.erdos_turan_uniform
+Used in theorem11: PrimeFactors.sample_grid
+Used in theorem11: PrimeFactors.ET.saw_coeff
+Used in theorem11: PrimeFactors.ET.expansion_bound
+Used in theorem11: PrimeFactors.ET.mass
+Used in theorem11: PrimeFactors.ET.tail
+Used in theorem11: PrimeFactors.ET.unsmooth
+Used in theorem11: PrimeFactors.ET.saw_dc
+Used in theorem11: PrimeFactors.ET.harmonic_bound
+Used in theorem11: PrimeFactors.box_card_estimate
+Used in theorem11: PrimeFactors.rectangle_interval_bound
+Used in theorem11: PrimeFactors.limit_of_discrepancy
+Used in theorem11: PrimeFactors.count_as_samples
+Used in theorem11: PrimeFactors.mass_as_samples
+Used in theorem11: PrimeFactors.ford_qian
+Used in theorem11: PrimeFactors.prime_ideal_theorem
+Used in theorem11: PrimeFactors.idealMangoldt_to_fq
+Used in theorem11: PrimeFactors.fordQian_of_theta_exp
+Used in theorem11: PrimeFactors.idealMangoldt_degreeOne
+Used in theorem11: PrimeFactors.exists_degreeOne
+Used in theorem11: PrimeFactors.rho_integralNormalization
+Used in theorem11: PrimeFactors.rho_minpoly_eq_degreeOne
+Used in theorem11: PrimeFactors.ideal_continuation
+Used in theorem11: PrimeFactors.idealA_power
+Used in theorem11: PrimeFactors.idealA_landau
+Used in theorem11: PrimeFactors.idealA_limit
+Used in theorem11: PrimeFactors.Landau.class_estimate
+Used in theorem11: PrimeFactors.Landau.class_count_eq
+Used in theorem11: PrimeFactors.Landau.cover_region
+Used in theorem11: PrimeFactors.Landau.chart_frontier
+Used in theorem11: PrimeFactors.Landau.chart_lipschitz
+Used in theorem11: PrimeFactors.face_cover
+Used in theorem11: PrimeFactors.lattice_bound
+Used in theorem11: PrimeFactors.landau_cells
+Used in theorem11: PrimeFactors.idealCoeff_sum
+Used in theorem11: PrimeFactors.idealCoeff_summable
+Used in theorem11: PrimeFactors.ideal_ZF
+Used in theorem11: PrimeFactors.idealMangoldt_summable
+Used in theorem11: PrimeFactors.idealMangoldt_mul
+Used in theorem11: PrimeFactors.idealMangoldt_convolution_complex
+Used in theorem11: PrimeFactors.idealMangoldt_convolution
+Used in theorem11: PrimeFactors.log_ideal_powers
+Used in theorem11: PrimeFactors.zero_free
+Used in theorem11: PrimeFactors.ZF.zero_free_double
+Used in theorem11: PrimeFactors.ZF.vertical_control
+Used in theorem11: PrimeFactors.ZF.local_control
+Used in theorem11: PrimeFactors.ZF.extract_zero
+Used in theorem11: PrimeFactors.ZF.regular_bound
+Used in theorem11: PrimeFactors.ZF.real_to_norm
+Used in theorem11: PrimeFactors.ZF.normalized_log
+Used in theorem11: PrimeFactors.Perron.quantitative_pnt
+Used in theorem11: PrimeFactors.Perron.choose_parameters
+Used in theorem11: PrimeFactors.Perron.unsmooth_exp
+Used in theorem11: PrimeFactors.Perron.smooth_identity
+Used in theorem11: PrimeFactors.Perron.right_majorant
+Used in theorem11: PrimeFactors.Perron.reg_diff
+Used in theorem11: PrimeFactors.Perron.shift
+Used in theorem11: PrimeFactors.Perron.trunc
+Used in theorem11: PrimeFactors.Perron.rect
+Used in theorem11: PrimeFactors.Perron.series_formula
+Used in theorem11: PrimeFactors.Perron.main_value
+Used in theorem11: PrimeFactors.Perron.invert_ramp
+Used in theorem11: PrimeFactors.Perron.invert
+Used in theorem11: PrimeFactors.Perron.has_ramp
+Used in theorem11: PrimeFactors.Perron.has_main
+PASS. Excluded 10 alternative inputs and proof paths for theorem11_elementary.
+Used in theorem11_elementary: PrimeFactors.main_pointwise
+Used in theorem11_elementary: PrimeFactors.main_seven
+Used in theorem11_elementary: PrimeFactors.seven_lower_function
+Used in theorem11_elementary: PrimeFactors.seven_lower_of_means
+Used in theorem11_elementary: PrimeFactors.good_iff_largestPrime
+Used in theorem11_elementary: PrimeFactors.proposition21_pointwise
+Used in theorem11_elementary: PrimeFactors.proposition21_from_roots
+Used in theorem11_elementary: PrimeFactors.indicator_error
+Used in theorem11_elementary: PrimeFactors.indicator_sharp
+Used in theorem11_elementary: PrimeFactors.indicator_count
+Used in theorem11_elementary: PrimeFactors.indicator_pointwise
+Used in theorem11_elementary: PrimeFactors.weight_limit
+Used in theorem11_elementary: PrimeFactors.polynomial_growth
+Used in theorem11_elementary: PrimeFactors.small_sharp
+Used in theorem11_elementary: PrimeFactors.small_linear_error
+Used in theorem11_elementary: PrimeFactors.small_sum_eq
+Used in theorem11_elementary: PrimeFactors.rho_prime_power_bounded
+Used in theorem11_elementary: PrimeFactors.root_lifting
+Used in theorem11_elementary: PrimeFactors.integral_bezout
+Used in theorem11_elementary: PrimeFactors.lemma22_pointwise
+Used in theorem11_elementary: PrimeFactors.lemma32_pointwise
+Used in theorem11_elementary: PrimeFactors.lemma33
+Used in theorem11_elementary: PrimeFactors.lemma34
+Used in theorem11_elementary: PrimeFactors.lemma33_of_weil
+Used in theorem11_elementary: PrimeFactors.residue_class_bound
+Used in theorem11_elementary: PrimeFactors.residue_class_saving
+Used in theorem11_elementary: PrimeFactors.fourier_from_classes
+Used in theorem11_elementary: PrimeFactors.concrete_boxes
+Used in theorem11_elementary: PrimeFactors.prime_support
+Used in theorem11_elementary: PrimeFactors.sharp_phase_error
+Used in theorem11_elementary: PrimeFactors.kept_phase_rows
+Used in theorem11_elementary: PrimeFactors.kept_phase_bound
+Used in theorem11_elementary: PrimeFactors.phaseData_sharp
+Used in theorem11_elementary: PrimeFactors.sum_slots_of_injection
+Used in theorem11_elementary: PrimeFactors.actual_assignment
+Used in theorem11_elementary: PrimeFactors.short_parametrization_of_irreducible
+Used in theorem11_elementary: PrimeFactors.short_polynomial
+Used in theorem11_elementary: PrimeFactors.short_polynomial_norm_bound
+Used in theorem11_elementary: PrimeFactors.shortCramer_bound
+Used in theorem11_elementary: PrimeFactors.norm_prime_parameter
+Used in theorem11_elementary: PrimeFactors.norm_split
+Used in theorem11_elementary: PrimeFactors.norm_aeval_eq_prod
+Used in theorem11_elementary: PrimeFactors.Assignment.active_unique
+Used in theorem11_elementary: PrimeFactors.Assignment.assign_inj
+Used in theorem11_elementary: PrimeFactors.Assignment.slot_phase
+Used in theorem11_elementary: PrimeFactors.Assignment.unassigned_zero
+Used in theorem11_elementary: PrimeFactors.discarded_count
+Used in theorem11_elementary: PrimeFactors.badP_count
+Used in theorem11_elementary: PrimeFactors.badQ_count
+Used in theorem11_elementary: PrimeFactors.splitFactor_localV
+Used in theorem11_elementary: PrimeFactors.rationalData_rowV
+Used in theorem11_elementary: PrimeFactors.rowV_prod
+Used in theorem11_elementary: PrimeFactors.lemma33_numerator
+Used in theorem11_elementary: PrimeFactors.lemma33_pole_count
+Used in theorem11_elementary: PrimeFactors.iterDiff_localWave
+Used in theorem11_elementary: PrimeFactors.simple_partial_fractions
+Used in theorem11_elementary: PrimeFactors.pole_fraction_descent
+Used in theorem11_elementary: PrimeFactors.simplePoleWeil
+Used in theorem11_elementary: PrimeFactors.simplePoleWeil_of_polynomialFraction
+Used in theorem11_elementary: PrimeFactors.single_pole_norm
+Used in theorem11_elementary: PrimeFactors.bombieri_weil
+Used in theorem11_elementary: PrimeFactors.BW.trace_bound
+Used in theorem11_elementary: PrimeFactors.BW.step_fibre
+Used in theorem11_elementary: PrimeFactors.BW.step_transfer
+Used in theorem11_elementary: PrimeFactors.BW.step_aux
+Used in theorem11_elementary: PrimeFactors.BW.trace_local
+Used in theorem11_elementary: PrimeFactors.BW.parameters
+Used in theorem11_elementary: PrimeFactors.BW.auxiliary
+Used in theorem11_elementary: PrimeFactors.BW.term_sum_ne
+Used in theorem11_elementary: PrimeFactors.BW.ordIdx_inj
+Used in theorem11_elementary: PrimeFactors.BW.count_order
+Used in theorem11_elementary: PrimeFactors.power_bound
+Used in theorem11_elementary: PrimeFactors.bw_terminate
+Used in theorem11_elementary: PrimeFactors.bw_terminate_of_twist
+Used in theorem11_elementary: PrimeFactors.bwWeight_log
+Used in theorem11_elementary: PrimeFactors.bwLogPhase_twist
+Used in theorem11_elementary: PrimeFactors.bw_recurrence
+Used in theorem11_elementary: PrimeFactors.bw_growth
+Used in theorem11_elementary: PrimeFactors.bw_extend
+Used in theorem11_elementary: PrimeFactors.bw_sum_one
+Used in theorem11_elementary: PrimeFactors.bw_initial
+Used in theorem11_elementary: PrimeFactors.correlation_of_complete_bound
+Used in theorem11_elementary: PrimeFactors.correlation_decay
+Used in theorem11_elementary: PrimeFactors.iterated_differencing
+Used in theorem11_elementary: PrimeFactors.van_der_corput_step
+Used in theorem11_elementary: PrimeFactors.sharp_discrepancy
+Used in theorem11_elementary: PrimeFactors.sharp_fixed
+Used in theorem11_elementary: PrimeFactors.sharp_block
+Used in theorem11_elementary: PrimeFactors.erdos_turan
+Used in theorem11_elementary: PrimeFactors.erdos_turan_uniform
+Used in theorem11_elementary: PrimeFactors.sample_grid
+Used in theorem11_elementary: PrimeFactors.ET.saw_coeff
+Used in theorem11_elementary: PrimeFactors.ET.expansion_bound
+Used in theorem11_elementary: PrimeFactors.ET.mass
+Used in theorem11_elementary: PrimeFactors.ET.tail
+Used in theorem11_elementary: PrimeFactors.ET.unsmooth
+Used in theorem11_elementary: PrimeFactors.ET.saw_dc
+Used in theorem11_elementary: PrimeFactors.ET.harmonic_bound
+Used in theorem11_elementary: PrimeFactors.box_card_estimate
+Used in theorem11_elementary: PrimeFactors.rectangle_interval_bound
+Used in theorem11_elementary: PrimeFactors.limit_of_discrepancy
+Used in theorem11_elementary: PrimeFactors.count_as_samples
+Used in theorem11_elementary: PrimeFactors.mass_as_samples
+Used in theorem11_elementary: PrimeFactors.localMass_limit_from_duplicates
+Used in theorem11_elementary: PrimeFactors.elementary_limit_from_duplicates
+Used in theorem11_elementary: PrimeFactors.prime_duplicate_bound_of_band
+Used in theorem11_elementary: PrimeFactors.prime_duplicate_error
+Used in theorem11_elementary: PrimeFactors.duplicate_error
+Used in theorem11_elementary: PrimeFactors.rootMean_of_closed
+Used in theorem11_elementary: PrimeFactors.band_limit
+Used in theorem11_elementary: PrimeFactors.root_estimate_of_weighted
+Used in theorem11_elementary: PrimeFactors.prime_root_remainder
+Used in theorem11_elementary: PrimeFactors.weighted_prime_roots
+Used in theorem11_elementary: PrimeFactors.exists_degreeOne
+Used in theorem11_elementary: PrimeFactors.rho_minpoly_eq_degreeOne
+Used in theorem11_elementary: PrimeFactors.rho_integralNormalization
+Used in theorem11_elementary: PrimeFactors.degreePrimeSum_bounded
+Used in theorem11_elementary: PrimeFactors.cube_prime_total
+Used in theorem11_elementary: PrimeFactors.cube_mass_bound
+Used in theorem11_elementary: PrimeFactors.cube_prime_error
+Used in theorem11_elementary: PrimeFactors.cube_prime_sum
+Used in theorem11_elementary: PrimeFactors.cube_convolution
+Used in theorem11_elementary: PrimeFactors.cube_log_bound
+Used in theorem11_elementary: PrimeFactors.log_ideal_powers
+Used in theorem11_elementary: PrimeFactors.total_inertia
+Used in theorem11_elementary: PrimeFactors.dyadic_interpolate
+Used in theorem11_elementary: PrimeFactors.norm_cube
+Used in theorem11_elementary: PrimeFactors.NormCube.count
+Used in theorem11_elementary: PrimeFactors.NormCube.translated
+Used in theorem11_elementary: PrimeFactors.NormCube.representatives
+Used in theorem11_elementary: PrimeFactors.cube_error
+PASS. Excluded 7 alternative inputs and proof paths for theorem11_from_ford_qian.
+Used in theorem11_from_ford_qian: PrimeFactors.FordQian
+Used in theorem11_from_ford_qian: PrimeFactors.weighted_of_fq
+Used in theorem11_from_ford_qian: PrimeFactors.root_estimate_of_fq
+Used in theorem11_from_ford_qian: PrimeFactors.paper_from_ford_qian
+Used in theorem11_from_ford_qian: PrimeFactors.proposition21_from_roots
+Used in theorem11_from_ford_qian: PrimeFactors.sharp_discrepancy
+Used in theorem11_from_ford_qian: PrimeFactors.lemma33
+Used in theorem11_from_ford_qian: PrimeFactors.lemma34
+Used in theorem11_from_ford_qian: PrimeFactors.bombieri_weil
+Used in theorem11_from_ford_qian: PrimeFactors.indicator_sharp
+Used in theorem11_from_ford_qian: PrimeFactors.small_sharp
+Used in theorem11_from_ford_qian: PrimeFactors.erdos_turan
+PASS. No RootMean, PrimeRootEstimate, IndexInput or external Weil estimate in theorem11_averaged dependencies.
+Used in theorem11_averaged: PrimeFactors.lemma32
+Used in theorem11_averaged: PrimeFactors.prime_support
+Used in theorem11_averaged: PrimeFactors.main_unconditional
+Used in theorem11_averaged: PrimeFactors.proposition21
+Used in theorem11_averaged: PrimeFactors.lemma22
+Used in theorem11_averaged: PrimeFactors.concrete_boxes
+Used in theorem11_averaged: PrimeFactors.concrete_box_bound
+Used in theorem11_averaged: PrimeFactors.actual_row_bound
+Used in theorem11_averaged: PrimeFactors.light_row_bound
+Used in theorem11_averaged: PrimeFactors.lightData_rowV
+Used in theorem11_averaged: PrimeFactors.sharp_prime_bounds
+Used in theorem11_averaged: PrimeFactors.exceptional_indices
+Used in theorem11_averaged: PrimeFactors.bad_moduli
+Used in theorem11_averaged: PrimeFactors.bad_cofactor_cover
+Used in theorem11_averaged: PrimeFactors.localV_scale
+Used in theorem11_averaged: PrimeFactors.bad_scalar_count
+Used in theorem11_averaged: PrimeFactors.scalarEstimate_proved
+Used in theorem11_averaged: PrimeFactors.scalar_mass_bound
+Used in theorem11_averaged: PrimeFactors.shiftMass_average
+Used in theorem11_averaged: PrimeFactors.scalar_split_first_moment
+Used in theorem11_averaged: PrimeFactors.scalar_diff_first_moment
+Used in theorem11_averaged: PrimeFactors.scalar_pole_first_moment
+Used in theorem11_averaged: PrimeFactors.proper_fraction_fibres
+Used in theorem11_averaged: PrimeFactors.scalar_first_moment
+Used in theorem11_averaged: PrimeFactors.scalar_second_moment
+Used in theorem11_averaged: PrimeFactors.PrimeCharacter.orthogonality
+Used in theorem11_averaged: PrimeFactors.avg_correlation
+Used in theorem11_averaged: PrimeFactors.avg_iterated
+Used in theorem11_averaged: PrimeFactors.shiftMass_restrict
+Used in theorem11_averaged: PrimeFactors.averaged_differencing
+Used in theorem11_averaged: PrimeFactors.residue_class_bound
+Used in theorem11_averaged: PrimeFactors.residue_class_saving
+Used in theorem11_averaged: PrimeFactors.good_iff_largestPrime
+Used in theorem11_averaged: PrimeFactors.pole_fraction_descent
+Used in theorem11_averaged: PrimeFactors.actual_assignment
+Used in theorem11_averaged: PrimeFactors.short_parametrization_of_irreducible
+Used in theorem11_averaged: PrimeFactors.short_polynomial
+Used in theorem11_averaged: PrimeFactors.short_polynomial_norm_bound
+Used in theorem11_averaged: PrimeFactors.norm_prime_parameter
+Used in theorem11_averaged: PrimeFactors.shortCramer_bound
+Used in theorem11_averaged: PrimeFactors.short_rows_card
+Used in theorem11_averaged: PrimeFactors.index_rows
+Used in theorem11_averaged: PrimeFactors.Assignment.active_unique
+Used in theorem11_averaged: PrimeFactors.Assignment.assign_inj
+Used in theorem11_averaged: PrimeFactors.Assignment.slot_phase
+Used in theorem11_averaged: PrimeFactors.Assignment.unassigned_zero
+Used in theorem11_averaged: PrimeFactors.root_product_cross
+Used in theorem11_averaged: PrimeFactors.discarded_count
+Used in theorem11_averaged: PrimeFactors.badP_count
+Used in theorem11_averaged: PrimeFactors.badQ_count
+Used in theorem11_averaged: PrimeFactors.row_bounds_eventually
+Used in theorem11_averaged: PrimeFactors.rightSet_counts
+Used in theorem11_averaged: PrimeFactors.short_local
+Used in theorem11_averaged: PrimeFactors.norm_split
+Used in theorem11_averaged: PrimeFactors.norm_aeval_eq_prod
+Used in theorem11_averaged: PrimeFactors.splitFactor_localV
+Used in theorem11_averaged: PrimeFactors.exists_primeCharacter
+Used in theorem11_averaged: PrimeFactors.rowV_prod
+Used in theorem11_averaged: PrimeFactors.sum_slots_of_injection
+Used in theorem11_averaged: PrimeFactors.sample_floor
+Used in theorem11_averaged: PrimeFactors.phase_split_error
+Used in theorem11_averaged: PrimeFactors.box_card_estimate
+Used in theorem11_averaged: PrimeFactors.rho_tuple_le
+Used in theorem11_averaged: PrimeFactors.lemma33_numerator
+Used in theorem11_averaged: PrimeFactors.simple_partial_fractions
+Used in theorem11_averaged: PrimeFactors.residueCoeff_frobenius
+Used in theorem11_averaged: PrimeFactors.residueCoeff_support
+Used in theorem11_averaged: PrimeFactors.iterDiff_localWave
+Used in theorem11_averaged: PrimeFactors.lemma33_pole_count
+Used in theorem11_averaged: PrimeFactors.rectangleError_of_mass
+Used in theorem11_averaged: PrimeFactors.relative_error_of_mass
+Used in theorem11_averaged: PrimeFactors.prime_band_asymptotic
+Used in theorem11_averaged: PrimeFactors.root_firstMoment
+Used in theorem11_averaged: PrimeFactors.firstMoment_congr
+Used in theorem11_averaged: PrimeFactors.exists_degreeOne
+Used in theorem11_averaged: PrimeFactors.rho_integralNormalization
+Used in theorem11_averaged: PrimeFactors.rho_minpoly_eq_degreeOne
+Used in theorem11_averaged: PrimeFactors.degreeOne_moment
+Used in theorem11_averaged: PrimeFactors.degree_moment
+Used in theorem11_averaged: PrimeFactors.idealA_limit
+Used in theorem11_averaged: PrimeFactors.ideal_log_convolution
+Used in theorem11_averaged: PrimeFactors.ideal_log_error
+Used in theorem11_averaged: PrimeFactors.total_inertia
+Used in theorem11_averaged: PrimeFactors.degreeOne_log_le
+Used in theorem11_averaged: PrimeFactors.band_limit_of_moment
+Used in theorem11_averaged: PrimeFactors.root_lifting
+Used in theorem11_averaged: PrimeFactors.integral_bezout
+Used in theorem11_averaged: PrimeFactors.hits_bound
+Used in theorem11_averaged: PrimeFactors.small_sum_eq
+Used in theorem11_averaged: PrimeFactors.weighted_through_of_moment
+Used in theorem11_averaged: PrimeFactors.sparse_roots_of_moment
+Used in theorem11_averaged: PrimeFactors.smallMean_irreducible
+Used in theorem11_averaged: PrimeFactors.rho_mul
+Used in theorem11_averaged: PrimeFactors.count_as_samples
+Used in theorem11_averaged: PrimeFactors.mass_as_samples
+Used in theorem11_averaged: PrimeFactors.fixed_of_fourier
+Used in theorem11_averaged: PrimeFactors.grid_fourier
+Used in theorem11_averaged: PrimeFactors.grid_sets
+Used in theorem11_averaged: PrimeFactors.grid_mass_eq
+Used in theorem11_averaged: PrimeFactors.smoothing_bound
+Used in theorem11_averaged: PrimeFactors.bucketPair_card
+Used in theorem11_averaged: PrimeFactors.rectangle_interval_bound
+Used in theorem11_averaged: PrimeFactors.completion_bound
+Used in theorem11_averaged: PrimeFactors.fourier_from_classes
+Used in theorem11_averaged: PrimeFactors.polynomial_growth
+Used in theorem11_averaged: PrimeFactors.density_of_means
+Checked module PrimeFactors.Constants
+Checked module PrimeFactors.Rectangles
+Checked module PrimeFactors.Intervals
+Checked module PrimeFactors.Kernel
+Checked module PrimeFactors.Trig
+Checked module PrimeFactors.ETBase
+Checked module PrimeFactors.ETExpansion
+Checked module PrimeFactors.ETKernel
+Checked module PrimeFactors.ETSaw
+Checked module PrimeFactors.ETUnsmooth
+Checked module PrimeFactors.Growth
+Checked module PrimeFactors.Density
+Checked module PrimeFactors.LogSum
+Checked module PrimeFactors.Pointwise
+Checked module PrimeFactors.Multiplicity
+Checked module PrimeFactors.Ranges
+Checked module PrimeFactors.Main
+Checked module PrimeFactors.PrimeMass
+Checked module PrimeFactors.Symmetric
+Checked module PrimeFactors.Mean
+Checked module PrimeFactors.PeriodCount
+Checked module PrimeFactors.Samples
+Checked module PrimeFactors.Partition
+Checked module PrimeFactors.Lifting
+Checked module PrimeFactors.RootCounts
+Checked module PrimeFactors.Tail
+Checked module PrimeFactors.Boxes
+Checked module PrimeFactors.ErdosTuran
+Checked module PrimeFactors.Differencing
+Checked module PrimeFactors.Iteration
+Checked module PrimeFactors.Poles
+Checked module PrimeFactors.LocalDiff
+Checked module PrimeFactors.Completion
+Checked module PrimeFactors.Decay
+Checked module PrimeFactors.Weil
+Checked module PrimeFactors.Fractions
+Checked module PrimeFactors.Numerator
+Checked module PrimeFactors.Rational
+Checked module PrimeFactors.Smoothing
+Checked module PrimeFactors.GridSets
+Checked module PrimeFactors.Transfer
+Checked module PrimeFactors.Absorb
+Checked module PrimeFactors.Powers
+Checked module PrimeFactors.Weighted
+Checked module PrimeFactors.Sparse
+Checked module PrimeFactors.MomentBands
+Checked module PrimeFactors.SmallMean
+Checked module PrimeFactors.Reduction
+Checked module PrimeFactors.Scales
+Checked module PrimeFactors.Correlation
+Checked module PrimeFactors.Separation
+Checked module PrimeFactors.Assembly
+Checked module PrimeFactors.PhaseSplit
+Checked module PrimeFactors.SamplePhase
+Checked module PrimeFactors.Slots
+Checked module PrimeFactors.BoxFloor
+Checked module PrimeFactors.BoxCard
+Checked module PrimeFactors.Indexed
+Checked module PrimeFactors.ModWave
+Checked module PrimeFactors.BoxProduct
+Checked module PrimeFactors.Rows
+Checked module PrimeFactors.IdealBase
+Checked module PrimeFactors.KummerRoots
+Checked module PrimeFactors.NormPrime
+Checked module PrimeFactors.CramerPower
+Checked module PrimeFactors.CramerBound
+Checked module PrimeFactors.ShortVector
+Checked module PrimeFactors.Parametrization
+Checked module PrimeFactors.BadCount
+Checked module PrimeFactors.BoxScales
+Checked module PrimeFactors.RowChoice
+Checked module PrimeFactors.CRTFactors
+Checked module PrimeFactors.RightCount
+Checked module PrimeFactors.Discard
+Checked module PrimeFactors.NormSplit
+Checked module PrimeFactors.SinglePole
+Checked module PrimeFactors.LocalCharacter
+Checked module PrimeFactors.LocalSplit
+Checked module PrimeFactors.ShortLocal
+Checked module PrimeFactors.RowBounds
+Checked module PrimeFactors.WeilReduction
+Checked module PrimeFactors.IdealCount
+Checked module PrimeFactors.IdealFibres
+Checked module PrimeFactors.IdealLog
+Checked module PrimeFactors.LinearWeight
+Checked module PrimeFactors.IdealError
+Checked module PrimeFactors.Mertens
+Checked module PrimeFactors.PrimeReduction
+Checked module PrimeFactors.Construct
+Checked module PrimeFactors.PhaseSharp
+Checked module PrimeFactors.Mass
+Checked module PrimeFactors.ScalarOrthogonality
+Checked module PrimeFactors.BWBase
+Checked module PrimeFactors.BWOrder
+Checked module PrimeFactors.BWTrace
+Checked module PrimeFactors.BWDimension
+Checked module PrimeFactors.BWAux
+Checked module PrimeFactors.BWTransfer
+Checked module PrimeFactors.BWParameters
+Checked module PrimeFactors.BWDistribution
+Checked module PrimeFactors.BWStepanov
+Checked module PrimeFactors.BWBridge
+Checked module PrimeFactors.BWEuler
+Checked module PrimeFactors.BWTwist
+Checked module PrimeFactors.BWLog
+Checked module PrimeFactors.BWTerminate
+Checked module PrimeFactors.PowerBound
+Checked module PrimeFactors.BombieriWeil
+Checked module PrimeFactors.ArtinSchreier
+Checked module PrimeFactors.Additive
+Checked module PrimeFactors.CitedBound
+Checked module PrimeFactors.Original
+Checked module PrimeFactors.ETRectangles
+Checked module PrimeFactors.Indicator
+Checked module PrimeFactors.SmallSharp
+Checked module PrimeFactors.IndicatorSharp
+Checked module PrimeFactors.CubeConvolution
+Checked module PrimeFactors.CubeSum
+Checked module PrimeFactors.CubePrime
+Checked module PrimeFactors.CubeTotal
+Checked module PrimeFactors.CubeBase
+Checked module PrimeFactors.CubeRep
+Checked module PrimeFactors.CubeError
+Checked module PrimeFactors.Cube
+Checked module PrimeFactors.ReverseSum
+Checked module PrimeFactors.MertensSharp
+Checked module PrimeFactors.Duplicates
+Checked module PrimeFactors.PointwiseProof
+Checked module PrimeFactors.Seven
+Checked module PrimeFactors.FordQian
+Checked module PrimeFactors.FQPath
+Checked module PrimeFactors.LandauBase
+Checked module PrimeFactors.LandauChart
+Checked module PrimeFactors.LandauClass
+Checked module PrimeFactors.LandauGrid
+Checked module PrimeFactors.LandauCover
+Checked module PrimeFactors.LandauCells
+Checked module PrimeFactors.LandauLattice
+Checked module PrimeFactors.Landau
+Checked module PrimeFactors.IdealMangoldtBase
+Checked module PrimeFactors.IdealContinuation
+Checked module PrimeFactors.IdealMangoldtSum
+Checked module PrimeFactors.IdealMangoldtSeries
+Checked module PrimeFactors.ZFInput
+Checked module PrimeFactors.ZFRegular
+Checked module PrimeFactors.ZFLocal
+Checked module PrimeFactors.ZFGrowth
+Checked module PrimeFactors.IdealZF
+Checked module PrimeFactors.PowerToFQ
+Checked module PrimeFactors.IdealMangoldt
+Checked module PrimeFactors.PerronKernel
+Checked module PrimeFactors.PerronMain
+Checked module PrimeFactors.PerronSeries
+Checked module PrimeFactors.PerronIntegral
+Checked module PrimeFactors.PerronRect
+Checked module PrimeFactors.PerronShift
+Checked module PrimeFactors.ZFPositive
+Checked module PrimeFactors.ZF
+Checked module PrimeFactors.PerronRight
+Checked module PrimeFactors.PerronParameters
+Checked module PrimeFactors.PerronUnsmoothed
+Checked module PrimeFactors.Perron
+Checked module PrimeFactors.FordQianProof
+Checked module PrimeFactors.BadModuli
+Checked module PrimeFactors.ScalarPoles
+Checked module PrimeFactors.ScalarMass
+Checked module PrimeFactors.ScalarCount
+Checked module PrimeFactors.LocalScalar
+Checked module PrimeFactors.Exceptional
+Checked module PrimeFactors.LightCRT
+Checked module PrimeFactors.AvgIteration
+Checked module PrimeFactors.AvgDecay
+Checked module PrimeFactors.LightRow
+Checked module PrimeFactors.Unconditional
+Checked module PrimeFactors.Paper
+Checked module PrimeFactors
+PASS. Axioms used across all project declarations: [propext, Classical.choice, Quot.sound]
+Identical theorem already supplied by external imports: IsLocalization.integerNormalization.congr_simp
+Identical theorem already supplied by external imports: ZMod.instField.congr_simp
+PASS. Kernel replay checked 2050 project declarations on top of imported dependencies.
